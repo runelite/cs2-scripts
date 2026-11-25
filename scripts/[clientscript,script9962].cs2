@@ -18,6 +18,9 @@ switch_dbrow (%pvptut_active_tutorial) {
 	case pvptut_gear_switch :
 		if_settext("Gear Switching", $com_pvptut_scoreboard_ui_text2);
 		if_setonvartransmit("script9963($com_pvptut_scoreboard_ui_text2, $com_pvptut_scoreboard_ui_output3){pvptut_tutorials_score_2, pvptut_tutorials_highest_score_perm_2}", $com_pvptut_scoreboard_ui_output3);
+	case pvptut_vengeance :
+		if_settext("Taste Vengeance", $com_pvptut_scoreboard_ui_text2);
+		if_setonvartransmit("script9963($com_pvptut_scoreboard_ui_text2, $com_pvptut_scoreboard_ui_output3){pvptut_tutorials_score_3}", $com_pvptut_scoreboard_ui_output3);
 	case pvptut_boss_medium :
 		if_settext("Pete's Penultimate<br>Challenge", $com_pvptut_scoreboard_ui_text2);
 		if_setonvartransmit("script9963($com_pvptut_scoreboard_ui_text2, $com_pvptut_scoreboard_ui_output3){pvptut_tutorials_score_2, pvptut_tutorials_highest_score_perm_boss}", $com_pvptut_scoreboard_ui_output3);
