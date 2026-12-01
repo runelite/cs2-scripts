@@ -1,6 +1,6 @@
 // 747
 [clientscript,worldswitcher_init](component $component0, component $com_worldswitcher_title1, component $component2, component $component3, component $component4, component $component5, component $component6, component $component7, component $component8, component $component9, component $component10, component $component11, component $component12, component $component13, component $component14, component $component15, component $component16, component $com_worldswitcher_tooltip17)
-if_settext(~text_device("Right-click on worlds to<br>set them as Favourites.", "Long press on worlds to<br>set them as Favourites."), $component16);
+if_settext("<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Right-click on worlds to<br>set them as Favourites.,Long press on worlds to<br>set them as Favourites.>", $component16);
 def_int $int18 = 10;
 if ($com_worldswitcher_title1 ! null) {
 	if_settext("<col=9f9f9f>Loading...</col>", $com_worldswitcher_title1);
@@ -11,7 +11,7 @@ if ($com_worldswitcher_title1 ! null) {
 def_int $int19 = 16;
 def_int $int20 = 11;
 def_int $int21 = 32;
-if (~on_mobile = true) {
+if (~on_mobile = 1) {
 	$int19, $int20, $int21 = 24, 21, 48;
 }
 if_setsize(calc($int18 * 2), $int21, ^setsize_minus, ^setsize_abs, $component13);

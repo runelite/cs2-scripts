@@ -1,0 +1,49 @@
+java.lang.IllegalStateException: Opcode 61 in script 5036 not implemented
+
+.id                       5036
+.int_arg_count            0
+.long_arg_count           0
+.obj_arg_count            0
+   lconst                 0
+   lstore                
+   iconst                 1
+   istore                 0
+   iconst                 105
+   iconst                 83
+   iconst                 681
+   iload                  0
+   enum                  
+   istore                 1
+LABEL10:
+   iload                  1
+   iconst                 -1
+   if_icmpne              LABEL14
+   jump                   LABEL34
+LABEL14:
+   iload                  1
+   invoke                 8950
+   iconst                 0
+   if_icmpeq              LABEL19
+   jump                   LABEL23
+LABEL19:
+   lload                 
+   lconst                 200000000
+   4037                  
+   lstore                
+LABEL23:
+   iload                  0
+   iconst                 1
+   add                   
+   istore                 0
+   iconst                 105
+   iconst                 83
+   iconst                 681
+   iload                  0
+   enum                  
+   istore                 1
+   jump                   LABEL10
+LABEL34:
+   lload                 
+   return                
+   lconst                 -1
+   return                

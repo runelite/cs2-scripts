@@ -87,7 +87,7 @@ def_string $string13 = "<~script7643($int14)>%";
 def_string $string14 = ~script7643(oc_param($namedobj0, param_11));
 def_string $string15 = "<tostring(oc_param($namedobj0, param_14))> ticks (0.6s per)";
 def_int $int15 = max(1, oc_param($namedobj0, param_13));
-def_string $string16 = "<tostring($int15)> <~text_plural($int15, "tile", "tiles")>";
+def_string $string16 = "<int_0=<tostring($int15)>><int_0> <cond,int_0=1,tile,tiles>";
 $int8, $int9 = ~script7642(
 	0 = $component4, 
 	1 = $int8, 

@@ -29,7 +29,7 @@ LABEL19:
    iconst                 100
    4016                  
    if_icmplt              LABEL25
-   jump                   LABEL563
+   jump                   LABEL562
 LABEL25:
    iload                  6
    switch                
@@ -737,7 +737,7 @@ LABEL527:
    iload                  10
    iconst                 -1
    if_icmpne              LABEL531
-   jump                   LABEL558
+   jump                   LABEL557
 LABEL531:
    iload                  10
    oc_name               
@@ -752,12 +752,11 @@ LABEL531:
    iload                  9
    iconst                 2
    sub                   
+   sconst                 "<long_0="
    lload                 
-   lconst                 1000
-   lconst                 1000000
-   lconst                 1000000000
-   sconst                 ","
-   invoke                 9908
+   4125                  
+   sconst                 "><long_0:scale_3_1>"
+   join_string            3
    iconst                 0
    iload                  8
    iload                  7
@@ -766,13 +765,13 @@ LABEL531:
    invoke                 10269
    istore                 8
    istore                 7
-LABEL558:
+LABEL557:
    iload                  6
    iconst                 1
    add                   
    istore                 6
    jump                   LABEL19
-LABEL563:
+LABEL562:
    iconst                 0
    iconst                 0
    iload                  4
@@ -780,25 +779,25 @@ LABEL563:
    iload                  8
    iload                  4
    if_getheight          
-   if_icmpgt              LABEL572
-   jump                   LABEL577
-LABEL572:
+   if_icmpgt              LABEL571
+   jump                   LABEL576
+LABEL571:
    iconst                 0
    iload                  8
    iload                  4
    if_setscrollsize      
-   jump                   LABEL581
-LABEL577:
+   jump                   LABEL580
+LABEL576:
    iconst                 0
    iconst                 0
    iload                  4
    if_setscrollsize      
-LABEL581:
+LABEL580:
    iload                  5
    iconst                 -1
-   if_icmpne              LABEL585
-   jump                   LABEL594
-LABEL585:
+   if_icmpne              LABEL584
+   jump                   LABEL593
+LABEL584:
    iload                  5
    iload                  4
    iconst                 792
@@ -808,5 +807,5 @@ LABEL585:
    iconst                 773
    iconst                 788
    invoke                 31
-LABEL594:
+LABEL593:
    return                

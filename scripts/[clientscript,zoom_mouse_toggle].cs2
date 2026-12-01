@@ -2,13 +2,13 @@
 [clientscript,zoom_mouse_toggle](component $component0, component $component1, int $int2, component $component3)
 ~settings_side_op_sound;
 %varcint2 = 0;
-def_string $string0 = "<~text_device("Click", "Tap")> here to enable zooming using <~text_device("the mouse scroll wheel", "the pinch gesture")>.";
+def_string $string0 = "<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> here to enable zooming using <cond,!bool_m,the mouse scroll wheel,the pinch gesture>.";
 if ($int2 = 1) {
 	%camera_zoom_mouse_disabled = calc(1 - %camera_zoom_mouse_disabled);
 	if (%camera_zoom_mouse_disabled = 0) {
 		if_sethide(true, $component1);
 		if_setop(1, "Disable", $component0);
-		$string0 = "<~text_device("Click", "Tap")> here to disable zooming using <~text_device("the mouse scroll wheel", "the pinch gesture")>.";
+		$string0 = "<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> here to disable zooming using <cond,!bool_m,the mouse scroll wheel,the pinch gesture>.";
 	} else {
 		if_setop(1, "Enable", $component0);
 		if_sethide(false, $component1);

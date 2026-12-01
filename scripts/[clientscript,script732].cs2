@@ -7,7 +7,7 @@ $int3 = ~script2848($com_hunting_customfurs_choices_items1, 8, 16, 72, 5, $int3)
 $int3 = ~script2848($com_hunting_customfurs_choices_items1, 17, 19, 144, 40, $int3);
 cc_create($com_hunting_customfurs_footer2, ^iftype_text, 0, false);
 cc_setsize(if_getwidth($com_hunting_customfurs_footer2), if_getheight($com_hunting_customfurs_footer2), ^setsize_abs, ^setsize_abs);
-cc_settext("<~text_device("Right-click", "Long press")> an item in the shop to have it made for you.");
+cc_settext("<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Right-click,Long press> an item in the shop to have it made for you.");
 cc_setcolour(0xff981f);
 cc_settextfont(p12_full);
 cc_settextshadow(true);

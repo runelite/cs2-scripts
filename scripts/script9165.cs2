@@ -6,7 +6,10 @@ java.lang.IllegalStateException: Check failed.
 .obj_arg_count            0
    iload                  0
    sconst                 ""
-   sconst                 "Mining is a skill about gathering ores from the ||::"
+   sconst                 "<bool_m="
+   invoke                 1972
+   tostring              
+   sconst                 ">Mining is a skill about gathering ores from the ||::"
    sconst                 "123"
    sconst                 "::Mines|| around Gielinor. Use the tabs on the left to see which rocks can be mined and the Mining level required to mine them."
    sconst                 "||::p||"
@@ -19,11 +22,7 @@ java.lang.IllegalStateException: Check failed.
    sconst                 "122"
    sconst                 "::Mining Shops||, such as the one in the Dwarven Mine north of Falador, and are dropped by some monsters. A better pickaxe increases your chance to successfully mine the resources."
    sconst                 "||::p||"
-   sconst                 "Once you have a pickaxe, simply "
-   sconst                 "click"
-   sconst                 "tap"
-   invoke                 1971
-   sconst                 " on the type of rock you want to mine. Once mined, the rock will be depleted for a short period of time."
+   sconst                 "Once you have a pickaxe, simply <cond,!bool_m,click,tap> on the type of rock you want to mine. Once mined, the rock will be depleted for a short period of time."
    join_string            16
    invoke                 9182
    iload                  0

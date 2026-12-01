@@ -46,7 +46,7 @@ switch_int (%varclansetting33) {
 if_settext($string0, $com_pvp_arena_sidepanel_header1);
 if_settext($string1, $com_pvp_arena_sidepanel_groupname2);
 def_string $string2 = "";
-def_anyobj $anyobj3 = "<tostring(activeclansettings_getaffinedcount)>/<tostring(64)>";
+def_string $string3 = "<int_pc=<tostring(activeclansettings_getaffinedcount)>><int_pc_max=<tostring(64)>><int_pc>/<int_pc_max>";
 if ($int10 = 1) {
 	if ($int0 = 1) {
 		$string2 = "<col=ffb83f>Sign up</col> to be invited to fights.";
@@ -62,7 +62,7 @@ if ($int10 = 1) {
 } else if ($int11 = 1 & $int0 = 0) {
 	$string1 = "JC: <activeclansettings_getclanname>";
 	if_settext($string1, $com_pvp_arena_sidepanel_groupname2);
-	$string2 = ~text_device("<$anyobj3> - Click <col=ffb83f>Start</col> when ready.", "<$anyobj3> - Tap <col=ffb83f>Start</col> when ready.");
+	$string2 = append($string3, "<bool_m=<tostring(~on_mobile)>> - <cond,!bool_m,Click,Tap> <col=ffb83f>Start</col> when ready.");
 	~stonebutton_init("<col=0dc10d>Start</col>", $com_pvp_arena_sidepanel_left6, p12_full, 0);
 	if_setonop("opsound(event_op, 2)", $com_pvp_arena_sidepanel_left6);
 	~stonebutton_init("<col=ff981f>Options</col>", $com_pvp_arena_sidepanel_right7, p12_full, 0);
@@ -72,7 +72,7 @@ if ($int10 = 1) {
 	if_setonop("opsound(event_op, 2)", $com_pvp_arena_sidepanel_left6);
 	~stonebutton_init("<col=ff0000>Discard</col>", $com_pvp_arena_sidepanel_right7, p12_full, 0);
 } else {
-	$string2 = "<$anyobj3> - Waiting for group leader.";
+	$string2 = append($string3, " - Waiting for group leader.");
 	~stonebutton_draw(1, "<col=9f9f9f>---</col>", p12_full, 0, $com_pvp_arena_sidepanel_left6);
 	if_setonmouserepeat(null, $com_pvp_arena_sidepanel_left6);
 	if_setonmouseleave(null, $com_pvp_arena_sidepanel_left6);

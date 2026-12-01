@@ -10,9 +10,9 @@ if (%camera_zoom_mouse_disabled = 0) {
 }
 if_setondrag("zoom_slider_ondrag($com_settings_side_zoom_slider_bobble4, $com_settings_side_zoom_slider3, event_mousex)", $com_settings_side_zoom_slider_bobble4);
 if_setondragcomplete("zoom_slider_dragcomplete($com_settings_side_zoom_slider_bobble4, $com_settings_side_zoom_slider3, event_mousex)", $com_settings_side_zoom_slider_bobble4);
-def_string $string0 = "<~text_device("Click", "Tap")> here to enable zooming using <~text_device("the mouse scroll wheel", "the pinch gesture")>.";
+def_string $string0 = "<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> here to enable zooming using <cond,!bool_m,the mouse scroll wheel,the pinch gesture>.";
 if (%camera_zoom_mouse_disabled = 0) {
-	$string0 = "<~text_device("Click", "Tap")> here to disable zooming using <~text_device("the mouse scroll wheel", "the pinch gesture")>.";
+	$string0 = "<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> here to disable zooming using <cond,!bool_m,the mouse scroll wheel,the pinch gesture>.";
 }
 if_setonmouseover("zoom_outline(1, $com_settings_side_mouse_zoom1)", $com_settings_side_mouse_zoom1);
 if_setonmouseleave("zoom_outline(0, $com_settings_side_mouse_zoom1)", $com_settings_side_mouse_zoom1);

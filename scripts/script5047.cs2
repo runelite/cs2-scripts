@@ -1,0 +1,132 @@
+java.lang.IllegalStateException: Opcode 66 in script 5047 not implemented
+
+.id                       5047
+.int_arg_count            0
+.long_arg_count           2
+.obj_arg_count            0
+   lload                 
+   lconst                 0
+   if_lcmpeq              LABEL7
+   lload                  1
+   lconst                 0
+   if_lcmpeq              LABEL7
+   jump                   LABEL9
+LABEL7:
+   lconst                 0
+   return                
+LABEL9:
+   lload                  1
+   lconst                 1
+   if_lcmpeq              LABEL13
+   jump                   LABEL15
+LABEL13:
+   lload                 
+   return                
+LABEL15:
+   lload                 
+   lconst                 1
+   if_lcmpeq              LABEL19
+   jump                   LABEL21
+LABEL19:
+   lload                  1
+   return                
+LABEL21:
+   lload                  1
+   lconst                 0
+   if_lcmpgt              LABEL25
+   jump                   LABEL38
+LABEL25:
+   lload                 
+   lconst                 0
+   if_lcmpgt              LABEL29
+   jump                   LABEL38
+LABEL29:
+   lconst                 9223372036854775807
+   lload                 
+   4040                  
+   lload                  1
+   if_lcmplt              LABEL35
+   jump                   LABEL37
+LABEL35:
+   lconst                 9223372036854775807
+   return                
+LABEL37:
+   jump                   LABEL96
+LABEL38:
+   lload                  1
+   lconst                 0
+   if_lcmplt              LABEL42
+   jump                   LABEL72
+LABEL42:
+   lload                 
+   lconst                 0
+   if_lcmplt              LABEL46
+   jump                   LABEL72
+LABEL46:
+   lload                 
+   lconst                 -9223372036854775808
+   if_lcmpeq              LABEL53
+   lload                  1
+   lconst                 -9223372036854775808
+   if_lcmpeq              LABEL53
+   jump                   LABEL55
+LABEL53:
+   lconst                 9223372036854775807
+   return                
+LABEL55:
+   lconst                 0
+   lload                 
+   4038                  
+   lstore                
+   lconst                 0
+   lload                  1
+   4038                  
+   lstore                 1
+   lconst                 9223372036854775807
+   lload                 
+   4040                  
+   lload                  1
+   if_lcmplt              LABEL69
+   jump                   LABEL71
+LABEL69:
+   lconst                 9223372036854775807
+   return                
+LABEL71:
+   jump                   LABEL96
+LABEL72:
+   lload                  1
+   lconst                 0
+   if_lcmpgt              LABEL76
+   jump                   LABEL84
+LABEL76:
+   lload                 
+   lconst                 -9223372036854775808
+   lload                  1
+   4040                  
+   if_lcmplt              LABEL82
+   jump                   LABEL84
+LABEL82:
+   lconst                 -9223372036854775808
+   return                
+LABEL84:
+   lload                 
+   lconst                 0
+   if_lcmpgt              LABEL88
+   jump                   LABEL96
+LABEL88:
+   lload                  1
+   lconst                 -9223372036854775808
+   lload                 
+   4040                  
+   if_lcmplt              LABEL94
+   jump                   LABEL96
+LABEL94:
+   lconst                 -9223372036854775808
+   return                
+LABEL96:
+   lload                 
+   lload                  1
+   4039                  
+   return                
+   lconst                 -1
+   return                

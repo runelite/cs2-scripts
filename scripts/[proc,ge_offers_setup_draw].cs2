@@ -274,7 +274,7 @@ LABEL213:
    get_varp               1151
    iconst                 -1
    if_icmpne              LABEL225
-   jump                   LABEL469
+   jump                   LABEL466
 LABEL225:
    iload                  1
    iload                  8
@@ -326,11 +326,11 @@ LABEL263:
    cc_settext            
    jump                   LABEL272
 LABEL266:
+   sconst                 "<long_0="
    064                    5753
-   oload                  0
-   4126                  
-   sconst                 " coins"
-   join_string            2
+   4125                  
+   sconst                 "><long_0:spacer> coins"
+   join_string            3
    cc_settext            
 LABEL272:
    get_varbit             4396
@@ -362,7 +362,7 @@ LABEL293:
    iload                  15
    iload                  14
    invoke                 780
-   jump                   LABEL468
+   jump                   LABEL465
 LABEL298:
    get_varbit             4396
    4044                  
@@ -374,17 +374,17 @@ LABEL298:
    cc_find               
    iconst                 1
    if_icmpeq              LABEL309
-   jump                   LABEL432
+   jump                   LABEL429
 LABEL309:
    get_varbit             4397
    iconst                 1
    if_icmpeq              LABEL313
-   jump                   LABEL417
+   jump                   LABEL414
 LABEL313:
    get_varbit             13139
    iconst                 0
    if_icmpgt              LABEL317
-   jump                   LABEL417
+   jump                   LABEL414
 LABEL317:
    lconst                 5000000
    get_varbit             13139
@@ -397,7 +397,7 @@ LABEL317:
    lload                  1
    lconst                 0
    if_lcmpgt              LABEL329
-   jump                   LABEL401
+   jump                   LABEL398
 LABEL329:
    lload                 
    get_varbit             4396
@@ -418,111 +418,108 @@ LABEL340:
    if_lcmpeq              LABEL346
    jump                   LABEL356
 LABEL346:
-   sconst                 "1 coin <col=9f9f9f>("
+   sconst                 "<int_p="
+   get_varbit             13139
+   tostring              
+   sconst                 "><long_0="
    lload                 
-   oload                  0
-   4126                  
-   sconst                 " - "
-   invoke                 5731
-   sconst                 ")</col>"
+   4125                  
+   sconst                 ">1 coin <col=9f9f9f>(<long_0:spacer> - <int_p:percent_1>)</col>"
    join_string            5
    cc_settext            
    jump                   LABEL368
 LABEL356:
-   lload                  2
-   oload                  0
-   4126                  
-   sconst                 " coins <col=9f9f9f>("
+   sconst                 "<int_p="
+   get_varbit             13139
+   tostring              
+   sconst                 "><long_0="
    lload                 
-   oload                  0
-   4126                  
-   sconst                 " - "
-   invoke                 5731
-   sconst                 ")</col>"
-   join_string            6
+   4125                  
+   sconst                 "><long_1="
+   lload                  2
+   4125                  
+   sconst                 "><long_1:spacer> coins <col=9f9f9f>(<long_0:spacer> - <int_p:percent_1>)</col>"
+   join_string            7
    cc_settext            
 LABEL368:
-   jump                   LABEL400
+   jump                   LABEL397
 LABEL369:
    iconst                 495
    cc_settextfont        
    lload                  2
    lconst                 1
    if_lcmpeq              LABEL375
-   jump                   LABEL386
+   jump                   LABEL385
 LABEL375:
    sconst                 "<int_0="
    iconst                 5000000
    tostring              
-   sconst                 ">1 coin <col=9f9f9f>("
+   sconst                 "><long_0="
    lload                 
-   oload                  0
-   4126                  
-   sconst                 " - <int_0:spacer> per item)</col>"
+   4125                  
+   sconst                 ">1 coin <col=9f9f9f>(<long_0:spacer> - <int_0:spacer> per item)</col>"
    join_string            5
    cc_settext            
-   jump                   LABEL400
-LABEL386:
+   jump                   LABEL397
+LABEL385:
    sconst                 "<int_0="
    iconst                 5000000
    tostring              
-   sconst                 ">"
-   lload                  2
-   oload                  0
-   4126                  
-   sconst                 " coins <col=9f9f9f>("
+   sconst                 "><long_0="
    lload                 
-   oload                  0
-   4126                  
-   sconst                 " - <int_0:spacer> per item)</col>"
+   4125                  
+   sconst                 "><long_1="
+   lload                  2
+   4125                  
+   sconst                 "><long_1:spacer> coins <col=9f9f9f>(<long_0:spacer> - <int_0:spacer> per item)</col>"
    join_string            7
    cc_settext            
-LABEL400:
-   jump                   LABEL416
-LABEL401:
+LABEL397:
+   jump                   LABEL413
+LABEL398:
    iconst                 496
    cc_settextfont        
    lload                 
    lconst                 1
-   if_lcmpeq              LABEL407
-   jump                   LABEL410
-LABEL407:
+   if_lcmpeq              LABEL404
+   jump                   LABEL407
+LABEL404:
    sconst                 "1 coin <col=9f9f9f>(no fee expected)</col>"
    cc_settext            
-   jump                   LABEL416
-LABEL410:
+   jump                   LABEL413
+LABEL407:
+   sconst                 "<long_0="
    lload                 
-   oload                  0
-   4126                  
-   sconst                 " coins <col=9f9f9f>(no fee expected)</col>"
-   join_string            2
+   4125                  
+   sconst                 "><long_0:spacer> coins <col=9f9f9f>(no fee expected)</col>"
+   join_string            3
    cc_settext            
-LABEL416:
-   jump                   LABEL432
-LABEL417:
+LABEL413:
+   jump                   LABEL429
+LABEL414:
    iconst                 496
    cc_settextfont        
    lload                 
    lconst                 1
-   if_lcmpeq              LABEL423
-   jump                   LABEL426
-LABEL423:
+   if_lcmpeq              LABEL420
+   jump                   LABEL423
+LABEL420:
    sconst                 "1 coin"
    cc_settext            
-   jump                   LABEL432
-LABEL426:
+   jump                   LABEL429
+LABEL423:
+   sconst                 "<long_0="
    lload                 
-   oload                  0
-   4126                  
-   sconst                 " coins"
-   join_string            2
+   4125                  
+   sconst                 "><long_0:spacer> coins"
+   join_string            3
    cc_settext            
-LABEL432:
+LABEL429:
    lload                 
    lconst                 0
-   if_lcmpgt              LABEL436
-   jump                   LABEL464
-LABEL436:
+   if_lcmpgt              LABEL433
+   jump                   LABEL461
+LABEL433:
    iload                  14
    invoke                 208
    pop_int               
@@ -546,75 +543,75 @@ LABEL436:
    iload                  15
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL461
-   jump                   LABEL463
-LABEL461:
+   if_icmpeq              LABEL458
+   jump                   LABEL460
+LABEL458:
    sconst                 "<col=ffffff>Confirm</col>"
    cc_settext            
-LABEL463:
-   jump                   LABEL468
-LABEL464:
+LABEL460:
+   jump                   LABEL465
+LABEL461:
    iload                  1
    iload                  15
    iload                  14
    invoke                 780
-LABEL468:
-   jump                   LABEL514
-LABEL469:
+LABEL465:
+   jump                   LABEL511
+LABEL466:
    iload                  1
    iload                  8
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL475
-   jump                   LABEL478
-LABEL475:
+   if_icmpeq              LABEL472
+   jump                   LABEL475
+LABEL472:
    iconst                 6512
    iconst                 1
    cc_setobject_nonum    
-LABEL478:
+LABEL475:
    iload                  1
    iload                  9
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL484
-   jump                   LABEL486
-LABEL484:
+   if_icmpeq              LABEL481
+   jump                   LABEL483
+LABEL481:
    sconst                 "Choose an item..."
    cc_settext            
-LABEL486:
+LABEL483:
    iload                  1
    iload                  10
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL492
-   jump                   LABEL494
-LABEL492:
+   if_icmpeq              LABEL489
+   jump                   LABEL491
+LABEL489:
    sconst                 ""
    cc_settext            
-LABEL494:
+LABEL491:
    iload                  1
    iload                  11
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL500
-   jump                   LABEL502
-LABEL500:
+   if_icmpeq              LABEL497
+   jump                   LABEL499
+LABEL497:
    sconst                 ""
    cc_settext            
-LABEL502:
+LABEL499:
    iload                  1
    iload                  12
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL508
-   jump                   LABEL510
-LABEL508:
+   if_icmpeq              LABEL505
+   jump                   LABEL507
+LABEL505:
    sconst                 ""
    cc_settext            
-LABEL510:
+LABEL507:
    iload                  1
    iload                  15
    iload                  14
    invoke                 780
-LABEL514:
+LABEL511:
    return                

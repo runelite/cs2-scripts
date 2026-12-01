@@ -6,7 +6,10 @@ java.lang.IllegalStateException: Check failed.
 .obj_arg_count            0
    iload                  0
    sconst                 ""
-   sconst                 "Fishing is a skill about catching fish from bubbling ||::"
+   sconst                 "<bool_m="
+   invoke                 1972
+   tostring              
+   sconst                 ">Fishing is a skill about catching fish from bubbling ||::"
    sconst                 "113"
    sconst                 "::Fishing Spots|| all over Gielinor. Use the tabs on the left to see which level, tools and methods are required for catching certain fish. Many of these tools can be purchased from ||::"
    sconst                 "112"
@@ -17,11 +20,7 @@ java.lang.IllegalStateException: Check failed.
    sconst                 "||::hl||"
    sconst                 "To catch fish"
    sconst                 "||::/hl||"
-   sconst                 ", take the required equipment to a corresponding fishing spot then "
-   sconst                 "click"
-   sconst                 "tap"
-   invoke                 1971
-   sconst                 " the spot to start fishing. For example, a Small Fishing Net can be used to catch fish listed in the Small Net tab on the left and can be used on ||::"
+   sconst                 ", take the required equipment to a corresponding fishing spot then <cond,!bool_m,click,tap> the spot to start fishing. For example, a Small Fishing Net can be used to catch fish listed in the Small Net tab on the left and can be used on ||::"
    sconst                 "113"
    sconst                 "::Fishing Spots|| with the Net & Bait options."
    join_string            16

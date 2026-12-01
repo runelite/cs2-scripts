@@ -1,13 +1,41 @@
-// 3427
-[clientscript,account_summary_update_xp](component $component0, int $comsubid1, int $comsubid2, int $int3, fontmetrics $fontmetrics4)
-def_int $int5 = 0;
-def_int $int6 = 0;
-$int5, $int6 = ~stats_totalxp;
-def_int $int7 = 0;
-def_int $int8 = 0;
-$int7, $int8 = ~script3931;
-if ($int5 = $int7 & $int6 = $int8) {
-	~account_summary_update_text($component0, $comsubid1, $comsubid2, $int3, $fontmetrics4, "Total XP: <col=0dc10d><~stats_tostring_totalxp($int5, $int6)></col>");
-} else {
-	~account_summary_update_text($component0, $comsubid1, $comsubid2, $int3, $fontmetrics4, "Total XP: <col=0dc10d><~stats_tostring_totalxp($int5, $int6)></col>");
-}
+java.lang.IllegalStateException: Opcode 67 in script 3427 not implemented
+
+.id                       3427
+.int_arg_count            5
+.long_arg_count           0
+.obj_arg_count            0
+   invoke                 5035
+   lstore                
+   invoke                 5036
+   lstore                 1
+   lload                 
+   lload                  1
+   if_lcmpge              LABEL8
+   jump                   LABEL20
+LABEL8:
+   iload                  0
+   iload                  1
+   iload                  2
+   iload                  3
+   iload                  4
+   sconst                 "<long_0="
+   lload                 
+   4125                  
+   sconst                 ">Total XP: <col=0dc10d><long_0:spacer></col>"
+   join_string            3
+   invoke                 3947
+   jump                   LABEL31
+LABEL20:
+   iload                  0
+   iload                  1
+   iload                  2
+   iload                  3
+   iload                  4
+   sconst                 "<long_0="
+   lload                 
+   4125                  
+   sconst                 ">Total XP: <col=0dc10d><long_0:spacer></col>"
+   join_string            3
+   invoke                 3947
+LABEL31:
+   return                

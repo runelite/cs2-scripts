@@ -67,7 +67,7 @@ cc_setsize(0, 0, ^setsize_minus, ^setsize_minus);
 cc_setfill(true);
 cc_setcolour(^white);
 cc_settrans(255);
-if (~on_mobile = false) {
+if (~on_mobile = 0) {
 	if_setonmouseover("cc_settrans(event_com, cc_getid, 230, null)", bank_side_locks:ignorelocks);
 	if_setonmouseleave("cc_settrans(event_com, cc_getid, 255, null)", bank_side_locks:ignorelocks);
 }
@@ -90,7 +90,7 @@ cc_settextshadow(true);
 cc_settext($string0);
 if_setposition(0, $int6, ^setpos_abs_centre, ^setpos_abs_top, bank_side_locks:ignorelocks);
 $int6 = calc($int6 + if_getheight(bank_side_locks:ignorelocks));
-$string0 = "You may also enable <col=ffffff>extra <~text_device("right-click", "long press")> options</col> within the bank's inventory display, for locking & unlocking slots more conveniently.";
+$string0 = "<bool_m=<tostring(~on_mobile)>>You may also enable <col=ffffff>extra <cond,!bool_m,right-click,long press> options</col> within the bank's inventory display, for locking & unlocking slots more conveniently.";
 $int7 = calc(paraheight($string0, if_getwidth(bank_side_locks:right), p12_full) * 14 + 5);
 cc_create(bank_side_locks:right, ^iftype_text, $int4, false);
 $int4 = calc($int4 + 1);
@@ -102,7 +102,7 @@ cc_settextalign(^settextalign_left, ^settextalign_centre, 14);
 cc_settextshadow(true);
 cc_settext($string0);
 $int6 = calc($int6 + $int7);
-$string0 = "Show <~text_device("right-click", "long press")> options";
+$string0 = "<bool_m=<tostring(~on_mobile)>>Show <cond,!bool_m,right-click,long press> options";
 cc_deleteall(bank_side_locks:extraoptions);
 $int8 = 0;
 cc_create(bank_side_locks:extraoptions, ^iftype_rectangle, $int8, false);
@@ -112,7 +112,7 @@ cc_setsize(0, 0, ^setsize_minus, ^setsize_minus);
 cc_setfill(true);
 cc_setcolour(^white);
 cc_settrans(255);
-if (~on_mobile = false) {
+if (~on_mobile = 0) {
 	if_setonmouseover("cc_settrans(event_com, cc_getid, 230, null)", bank_side_locks:extraoptions);
 	if_setonmouseleave("cc_settrans(event_com, cc_getid, 255, null)", bank_side_locks:extraoptions);
 }

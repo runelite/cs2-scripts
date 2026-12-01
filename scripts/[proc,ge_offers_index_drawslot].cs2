@@ -1074,12 +1074,12 @@ LABEL947:
    cc_find               
    iconst                 1
    if_icmpeq              LABEL953
-   jump                   LABEL975
+   jump                   LABEL977
 LABEL953:
    lload                 
    lconst                 0
    if_lcmpgt              LABEL957
-   jump                   LABEL973
+   jump                   LABEL975
 LABEL957:
    iconst                 0
    cc_sethide            
@@ -1090,115 +1090,117 @@ LABEL957:
 LABEL963:
    sconst                 "1 coin"
    cc_settext            
-   jump                   LABEL972
+   jump                   LABEL974
 LABEL966:
+   sconst                 "<long_0="
    lload                 
-   sconst                 ","
-   invoke                 9907
+   4125                  
+   sconst                 ">"
+   sconst                 "<cond,long_0<100000,<long_0:spacer>,<long_0:scale_3_1>>"
    sconst                 " coins"
-   join_string            2
+   join_string            5
    cc_settext            
-LABEL972:
-   jump                   LABEL975
-LABEL973:
+LABEL974:
+   jump                   LABEL977
+LABEL975:
    iconst                 1
    cc_sethide            
-LABEL975:
+LABEL977:
    iload                  8
    iload                  20
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL981
-   jump                   LABEL983
-LABEL981:
+   if_icmpeq              LABEL983
+   jump                   LABEL985
+LABEL983:
    iconst                 0
    cc_sethide            
-LABEL983:
+LABEL985:
    iload                  8
    iload                  21
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL989
-   jump                   LABEL991
-LABEL989:
+   if_icmpeq              LABEL991
+   jump                   LABEL993
+LABEL991:
    iconst                 0
    cc_sethide            
-LABEL991:
+LABEL993:
    iload                  8
    iload                  23
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL997
-   jump                   LABEL999
-LABEL997:
+   if_icmpeq              LABEL999
+   jump                   LABEL1001
+LABEL999:
    iconst                 0
    cc_sethide            
-LABEL999:
+LABEL1001:
    iload                  8
    iload                  24
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL1005
-   jump                   LABEL1007
-LABEL1005:
+   if_icmpeq              LABEL1007
+   jump                   LABEL1009
+LABEL1007:
    iconst                 0
    cc_sethide            
-LABEL1007:
+LABEL1009:
    iload                  8
    iload                  22
    cc_find               
    iconst                 1
-   if_icmpeq              LABEL1013
-   jump                   LABEL1054
-LABEL1013:
+   if_icmpeq              LABEL1015
+   jump                   LABEL1056
+LABEL1015:
    iconst                 0
    cc_sethide            
    iload                  35
    iconst                 1
-   if_icmpeq              LABEL1019
-   jump                   LABEL1048
-LABEL1019:
+   if_icmpeq              LABEL1021
+   jump                   LABEL1050
+LABEL1021:
    iload                  36
    iconst                 -1
-   if_icmpne              LABEL1023
-   jump                   LABEL1041
-LABEL1023:
+   if_icmpne              LABEL1025
+   jump                   LABEL1043
+LABEL1025:
    lload                  2
    lconst                 2147483647
-   if_lcmpge              LABEL1027
-   jump                   LABEL1034
-LABEL1027:
+   if_lcmpge              LABEL1029
+   jump                   LABEL1036
+LABEL1029:
    iload                  9
    iload                  29
    iload                  30
    iconst                 14188576
    iload                  1
    invoke                 812
-   jump                   LABEL1040
-LABEL1034:
+   jump                   LABEL1042
+LABEL1036:
    iload                  9
    iload                  29
    iload                  30
    iconst                 24320
    iload                  1
    invoke                 812
-LABEL1040:
-   jump                   LABEL1047
-LABEL1041:
+LABEL1042:
+   jump                   LABEL1049
+LABEL1043:
    iload                  9
    iload                  29
    iload                  30
    iconst                 9371648
    iload                  1
    invoke                 812
-LABEL1047:
-   jump                   LABEL1054
-LABEL1048:
+LABEL1049:
+   jump                   LABEL1056
+LABEL1050:
    iload                  9
    iload                  29
    iload                  30
    iconst                 -1
    iload                  1
    invoke                 812
-LABEL1054:
+LABEL1056:
    return                

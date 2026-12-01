@@ -36,9 +36,9 @@ $string1, $string0 = ~script632($string0);
 if_settext($string1, skillmulti:title);
 def_boolean $boolean21 = enum(int, boolean, enum_5178, $int0);
 if ($boolean21 = true) {
-	if_settext("Choose a quantity, then <~text_device("click", "tap")> an item to begin.", skillmulti:instructions);
+	if_settext("<bool_m=<tostring(~on_mobile)>>Choose a quantity, then <cond,!bool_m,click,tap> an item to begin.", skillmulti:instructions);
 } else {
-	if_settext("<~text_device("Click", "Tap")> an item to begin.", skillmulti:instructions);
+	if_settext("<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> an item to begin.", skillmulti:instructions);
 	if_sethide(true, skillmulti:quantities);
 	if_setsize(480, 30, ^setsize_abs, ^setsize_abs, skillmulti:text);
 }
@@ -149,7 +149,7 @@ if ($int22 > 1) {
 		cc_settextfont(p11_full);
 		cc_settextalign(^settextalign_centre, ^settextalign_centre, 0);
 		cc_settextshadow(false);
-		if ($int34 = %skillmulti_previousselection & ~on_mobile = false & $boolean35 = true) {
+		if ($int34 = %skillmulti_previousselection & ~on_mobile = 0 & $boolean35 = true) {
 			cc_settext(enum(int, string, enum_1812, 36));
 		} else {
 			cc_settext(enum(int, string, enum_1812, $int34));

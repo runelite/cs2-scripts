@@ -3,10 +3,4 @@
 if ($int0 >= ^max_32bit_int) {
 	return("*");
 }
-if ($int0 >= 10000000) {
-	return(append(tostring(calc($int0 / 1000000)), "M"));
-}
-if ($int0 >= 10000) {
-	return(append(tostring(calc($int0 / 1000)), "K"));
-}
-return(tostring($int0));
+return("<int_v=<tostring($int0)>><int_v:scale_4>");

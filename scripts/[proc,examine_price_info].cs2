@@ -101,26 +101,25 @@ LABEL76:
    iload                  1
    iconst                 1
    if_icmpeq              LABEL80
-   jump                   LABEL104
+   jump                   LABEL103
 LABEL80:
    lload                 
    lconst                 1
    if_lcmpgt              LABEL84
-   jump                   LABEL96
+   jump                   LABEL95
 LABEL84:
-   sconst                 "Price of "
+   sconst                 "<long_0="
    lload                 
-   sconst                 ","
-   4126                  
-   sconst                 " x "
+   4125                  
+   sconst                 ">Price of <long_0:spacer> x "
    iload                  0
    oc_name               
    sconst                 ": "
    oload                  0
    join_string            6
    mes                   
-   jump                   LABEL103
-LABEL96:
+   jump                   LABEL102
+LABEL95:
    sconst                 "Price of "
    iload                  0
    oc_name               
@@ -128,12 +127,12 @@ LABEL96:
    oload                  0
    join_string            4
    mes                   
+LABEL102:
+   jump                   LABEL107
 LABEL103:
-   jump                   LABEL108
-LABEL104:
    sconst                 "Price: "
    oload                  0
    join_string            2
    mes                   
-LABEL108:
+LABEL107:
    return                

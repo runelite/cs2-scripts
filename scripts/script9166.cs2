@@ -6,7 +6,10 @@ java.lang.IllegalStateException: Check failed.
 .obj_arg_count            0
    iload                  0
    sconst                 ""
-   sconst                 "Your Prayer level determines which prayers you can activate and for how long. Prayers provide powerful combat effects from large bonuses to combat skills to negating all damage of a certain type. Use the tabs on the left to see what level is required to activate certain prayers. The required Prayer level and the effects of each prayer can also be viewed in the ||side_panel:5::"
+   sconst                 "<bool_m="
+   invoke                 1972
+   tostring              
+   sconst                 ">Your Prayer level determines which prayers you can activate and for how long. Prayers provide powerful combat effects from large bonuses to combat skills to negating all damage of a certain type. Use the tabs on the left to see what level is required to activate certain prayers. The required Prayer level and the effects of each prayer can also be viewed in the ||side_panel:5::"
    sconst                 "5"
    sconst                 "::Prayer panel::.||"
    sconst                 "||::p||"
@@ -19,11 +22,7 @@ java.lang.IllegalStateException: Check failed.
    sconst                 "||::/hl||"
    sconst                 ", open the ||side_panel:5::"
    sconst                 "5"
-   sconst                 "::Prayer panel|| and "
-   sconst                 "click"
-   sconst                 "tap"
-   invoke                 1971
-   sconst                 " a prayer you have the level for. While active, prayers drain your Prayer points over time. Equipment with a Prayer bonus can be equipped to reduce the drain rate."
+   sconst                 "::Prayer panel|| and <cond,!bool_m,click,tap> a prayer you have the level for. While active, prayers drain your Prayer points over time. Equipment with a Prayer bonus can be equipped to reduce the drain rate."
    sconst                 "||::p||"
    sconst                 "||::hl||"
    sconst                 "To restore Prayer points"

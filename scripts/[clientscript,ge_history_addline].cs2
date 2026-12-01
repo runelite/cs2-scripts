@@ -332,12 +332,12 @@ LABEL243:
    iload                  2
    iconst                 1
    if_icmpeq              LABEL316
-   jump                   LABEL376
+   jump                   LABEL370
 LABEL316:
    lload                  1
    lconst                 0
    if_lcmpgt              LABEL320
-   jump                   LABEL376
+   jump                   LABEL370
 LABEL320:
    lconst                 0
    lload                 
@@ -348,98 +348,90 @@ LABEL320:
    lload                  2
    lconst                 1
    if_lcmpeq              LABEL330
-   jump                   LABEL342
+   jump                   LABEL340
 LABEL330:
-   sconst                 "<col=ffb83f>1 coin</col><br><col=9f9f9f>("
+   sconst                 "<long_price="
    lload                 
-   sconst                 ","
-   4126                  
-   sconst                 " - "
+   4125                  
+   sconst                 "><long_tax="
    lload                  1
-   sconst                 ","
-   4126                  
-   sconst                 ")</col>"
+   4125                  
+   sconst                 "><col=ffb83f>1 coin</col><br><col=9f9f9f>(<long_price:spacer> - <long_tax:spacer>)</col>"
    join_string            5
    ostore                 0
-   jump                   LABEL357
-LABEL342:
-   sconst                 "<col=ffb83f>"
+   jump                   LABEL352
+LABEL340:
+   sconst                 "<long_net="
    lload                  2
-   sconst                 ","
-   4126                  
-   sconst                 " coins</col><br><col=9f9f9f>("
+   4125                  
+   sconst                 "><long_price="
    lload                 
-   sconst                 ","
-   4126                  
-   sconst                 " - "
+   4125                  
+   sconst                 "><long_tax="
    lload                  1
-   sconst                 ","
-   4126                  
-   sconst                 ")</col>"
+   4125                  
+   sconst                 "><col=ffb83f><long_net:spacer> coins</col><br><col=9f9f9f>(<long_price:spacer> - <long_tax:spacer>)</col>"
    join_string            7
    ostore                 0
-LABEL357:
+LABEL352:
    iload                  3
    iconst                 1
-   if_icmpgt              LABEL361
-   jump                   LABEL373
-LABEL361:
+   if_icmpgt              LABEL356
+   jump                   LABEL367
+LABEL356:
    oload                  0
-   sconst                 "<br>= "
+   sconst                 "<long_0="
    lload                  2
    iload                  3
    4044                  
    4040                  
-   sconst                 ","
-   4126                  
-   sconst                 " each"
+   4125                  
+   sconst                 "><br>= <long_0:spacer> each"
    join_string            4
    cc_settext            
-   jump                   LABEL375
-LABEL373:
+   jump                   LABEL369
+LABEL367:
    oload                  0
    cc_settext            
-LABEL375:
-   jump                   LABEL408
-LABEL376:
+LABEL369:
+   jump                   LABEL400
+LABEL370:
    lload                 
    lconst                 1
-   if_lcmpeq              LABEL380
-   jump                   LABEL383
-LABEL380:
+   if_lcmpeq              LABEL374
+   jump                   LABEL377
+LABEL374:
    sconst                 "<col=ffb83f>1 coin</col>"
    ostore                 0
-   jump                   LABEL390
-LABEL383:
-   sconst                 "<col=ffb83f>"
+   jump                   LABEL383
+LABEL377:
+   sconst                 "<long_price="
    lload                 
-   sconst                 ","
-   4126                  
-   sconst                 " coins</col>"
+   4125                  
+   sconst                 "><col=ffb83f><long_price:spacer)> coins</col>"
    join_string            3
    ostore                 0
-LABEL390:
+LABEL383:
    iload                  3
    iconst                 1
-   if_icmpgt              LABEL394
-   jump                   LABEL406
-LABEL394:
+   if_icmpgt              LABEL387
+   jump                   LABEL398
+LABEL387:
    oload                  0
-   sconst                 "<br>= "
+   sconst                 "<long_0="
    lload                 
    iload                  3
    4044                  
    4040                  
-   sconst                 ","
-   4126                  
-   sconst                 " each"
+   4125                  
+   sconst                 "><br>= <long_0:spacer> each"
    join_string            4
    cc_settext            
-   jump                   LABEL408
-LABEL406:
+   jump                   LABEL400
+LABEL398:
    oload                  0
    cc_settext            
-LABEL408:
+LABEL400:
    iload                  0
    iconst                 1
    add                   

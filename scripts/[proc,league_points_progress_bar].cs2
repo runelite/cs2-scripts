@@ -102,7 +102,7 @@ if (cc_find($component0, 0) = false) {
 					} else {
 						$string0 = "Fragment Slot unlocked at <tostring($int14)> points.";
 					}
-					if (~on_mobile = true) {
+					if (~on_mobile = 1) {
 						cc_setop(1, "Show Threshold");
 						cc_setonop("league_progress_bar_mobile_tooltip(event_com, event_comsubid, $component1, $string0, 512)");
 					} else {
@@ -138,7 +138,7 @@ if (cc_find($component0, 0) = false) {
 					} else {
 						$string0 = "Relic unlocked at <tostring($int14)> points.";
 					}
-					if (~on_mobile = true) {
+					if (~on_mobile = 1) {
 						cc_setop(1, "Show Threshold");
 						cc_setonop("league_progress_bar_mobile_tooltip(event_com, event_comsubid, $component1, $string0, 512)");
 					} else {
@@ -203,7 +203,7 @@ if ($comsubid10 ! -1 & cc_find($component0, $comsubid10) = true) {
 			if (%league_tutorial_completed < 9) {
 				cc_settext("You have enough points to unlock your next Relic!");
 			} else {
-				cc_settext("<~text_device("Click", "Tap")> here to select your next Relic!");
+				cc_settext("<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> here to select your next Relic!");
 				if_setop(1, "View", $component0);
 				if_setopbase("<col=ff981f>Relics</col>", $component0);
 			}

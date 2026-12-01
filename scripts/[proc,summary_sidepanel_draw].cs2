@@ -1,303 +1,613 @@
-// 3310
-[proc,summary_sidepanel_draw](component $component0, component $component1)(int)
-def_int $int2 = 0;
-def_int $int3 = 0;
-def_int $int4 = 0;
-def_int $int5 = 0;
-def_int $int6 = 0;
-def_int $int7 = 26;
-def_int $comsubid8 = 0;
-def_int $comsubid9 = 0;
-def_int $int10 = 0;
-def_int $int11 = 0;
-def_int $int12 = ~stat_totallevel;
-def_int $int13 = 0;
-def_int $int14 = 0;
-def_string $string0 = ",";
-$int13, $int14 = ~stats_totalxp;
-def_int $int15 = ~script3971;
-def_int $int16 = ~script3980;
-$int7 = 40;
-if (%varcint52 = 126) {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Combat Level:", 
-		7 = "", 
-		8 = "account_icons,0", 
-		9 = "<col=0dc10d><tostring(%varcint52)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 0
-	);
-} else {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Combat Level:", 
-		7 = "", 
-		8 = "account_icons,0", 
-		9 = "<col=0dc10d><tostring(%varcint52)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 0
-	);
-}
-$int10 = $int4;
-if (cc_find($component0, $comsubid8) = true) {
-	cc_setonstattransmit("account_summary_update_combatlevel(event_com, event_comsubid, $comsubid9, $int7, 0, $int11, p11_full){attack, strength, defence, hitpoints, prayer, magic, ranged}");
-}
-if ($int12 = calc(24 * 99)) {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Total Level:", 
-		7 = "", 
-		8 = "account_icons,1", 
-		9 = "<col=0dc10d><tostring($int12)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 1
-	);
-} else {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Total Level:", 
-		7 = "", 
-		8 = "account_icons,1", 
-		9 = "<col=0dc10d><tostring($int12)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 1
-	);
-}
-if (cc_find($component0, $comsubid8) = true) {
-	cc_setonstattransmit("account_summary_update_totallevel(event_com, event_comsubid, $comsubid9, $int7, $int10, $int11, p11_full)");
-}
-$int4 = 0;
-$int7 = 26;
-def_int $int17 = 0;
-def_int $int18 = 0;
-$int17, $int18 = ~script3931;
-if ($int13 = $int17 & $int14 = $int18) {
-	$int2, $int3, $int5, $comsubid8, $comsubid9 = ~script3949(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int6, 
-		4 = $int7, 
-		5 = "account_icons,2", 
-		6 = "Total XP: <col=0dc10d><~stats_tostring_totalxp($int13, $int14)></col>", 
-		7 = "", 
-		8 = $int2, 
-		9 = $int3, 
-		10 = p11_full, 
-		11 = p11_full
-	);
-} else {
-	$int2, $int3, $int5, $comsubid8, $comsubid9 = ~script3949(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int6, 
-		4 = $int7, 
-		5 = "account_icons,2", 
-		6 = "Total XP: <col=0dc10d><~stats_tostring_totalxp($int13, $int14)></col>", 
-		7 = "", 
-		8 = $int2, 
-		9 = $int3, 
-		10 = p11_full, 
-		11 = p11_full
-	);
-}
-if (cc_find($component0, $comsubid8) = true) {
-	cc_setonstattransmit("account_summary_update_xp(event_com, event_comsubid, $comsubid9, $int7, p11_full)");
-}
-$int7 = 52;
-if (~speedrunning_world = 1) {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Speedrun Points:", 
-		7 = "Quest List", 
-		8 = "achievement_diary_icons,0", 
-		9 = "<int_0=<tostring(~min(%speedrun_points, 800000))>><col=0dc10d><int_0:spacer></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 0
-	);
-} else if (%qp = %qp_max) {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Quests Completed:", 
-		7 = "Quest List", 
-		8 = "achievement_diary_icons,0", 
-		9 = "<col=0dc10d><tostring(%quests_completed_count)>/<tostring(%quests_total_count)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 0
-	);
-} else {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Quests Completed:", 
-		7 = "Quest List", 
-		8 = "achievement_diary_icons,0", 
-		9 = "<col=0dc10d><tostring(%quests_completed_count)>/<tostring(%quests_total_count)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 0
-	);
-}
-if ($int15 = $int16) {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Achievements Completed:", 
-		7 = "Achievement Diaries", 
-		8 = "achievement_diary_icons,1", 
-		9 = "<col=0dc10d><tostring($int15)>/<tostring($int16)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 1
-	);
-} else {
-	$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int4, 
-		4 = $int6, 
-		5 = $int7, 
-		6 = "Achievements Completed:", 
-		7 = "Achievement Diaries", 
-		8 = "achievement_diary_icons,1", 
-		9 = "<col=0dc10d><tostring($int15)>/<tostring($int16)></col>", 
-		10 = $int2, 
-		11 = $int3, 
-		12 = 1
-	);
-}
-$int4 = 0;
-$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-	0 = $component0, 
-	1 = $component1, 
-	2 = $int5, 
-	3 = $int4, 
-	4 = $int6, 
-	5 = $int7, 
-	6 = "Combat Tasks Completed:", 
-	7 = "Overview", 
-	8 = "account_icons,3", 
-	9 = "<col=0dc10d><tostring(~script4765)>/<tostring(~script4766)></col>", 
-	10 = $int2, 
-	11 = $int3, 
-	12 = 0
-);
-if (cc_find($component1, calc($int3 - 1)) = true) {
-	cc_setop(2, "Bosses");
-	cc_setop(3, "Tasks");
-	cc_setop(4, "Rewards");
-}
-$int2, $int3, $int5, $int4, $int11, $comsubid8, $comsubid9 = ~script3950(
-	0 = $component0, 
-	1 = $component1, 
-	2 = $int5, 
-	3 = $int4, 
-	4 = $int6, 
-	5 = $int7, 
-	6 = "Collections Logged:", 
-	7 = "Collection Log", 
-	8 = "account_icons,4", 
-	9 = "<col=0dc10d><tostring(%collection_count_highscores)>/<tostring(%collection_count_max)></col>", 
-	10 = $int2, 
-	11 = $int3, 
-	12 = 1
-);
-if (cc_find($component1, calc($int3 - 1)) = true) {
-	cc_setop(2, "Collection Overview");
-}
-$int7 = 24;
-def_string $string1 = "Time Played:";
-if (%account_summary_display_playtime = 1) {
-	$int2, $int3, $int5, $comsubid8, $comsubid9 = ~script3949(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int6, 
-		4 = $int7, 
-		5 = null, 
-		6 = "<$string1> <col=0dc10d><~tostring_minutes(%varcint526, 1)></col>", 
-		7 = "Hide", 
-		8 = $int2, 
-		9 = $int3, 
-		10 = p11_full, 
-		11 = p11_full
-	);
-} else if (~on_mobile = true) {
-	$int2, $int3, $int5, $comsubid8, $comsubid9 = ~script3949(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int6, 
-		4 = $int7, 
-		5 = null, 
-		6 = "<$string1> Tap to reveal.", 
-		7 = "Reveal", 
-		8 = $int2, 
-		9 = $int3, 
-		10 = p11_full, 
-		11 = p11_full
-	);
-} else {
-	$int2, $int3, $int5, $comsubid8, $comsubid9 = ~script3949(
-		0 = $component0, 
-		1 = $component1, 
-		2 = $int5, 
-		3 = $int6, 
-		4 = $int7, 
-		5 = null, 
-		6 = "<$string1> Click to reveal.", 
-		7 = "Reveal", 
-		8 = $int2, 
-		9 = $int3, 
-		10 = p11_full, 
-		11 = p11_full
-	);
-}
-return(0);
+java.lang.IllegalStateException: Opcode 67 in script 3310 not implemented
+
+.id                       3310
+.int_arg_count            2
+.long_arg_count           0
+.obj_arg_count            0
+   iconst                 0
+   istore                 2
+   iconst                 0
+   istore                 3
+   iconst                 0
+   istore                 4
+   iconst                 0
+   istore                 5
+   iconst                 0
+   istore                 6
+   iconst                 26
+   istore                 7
+   iconst                 0
+   istore                 8
+   iconst                 0
+   istore                 9
+   iconst                 0
+   istore                 10
+   iconst                 0
+   istore                 11
+   invoke                 1007
+   istore                 12
+   invoke                 3971
+   istore                 13
+   invoke                 3980
+   istore                 14
+   iconst                 40
+   istore                 7
+   get_varc_int           52
+   iconst                 126
+   if_icmpeq              LABEL32
+   jump                   LABEL58
+LABEL32:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Combat Level:"
+   sconst                 ""
+   iconst                 3386
+   sconst                 "<col=0dc10d>"
+   get_varc_int           52
+   tostring              
+   sconst                 "</col>"
+   join_string            3
+   iload                  2
+   iload                  3
+   iconst                 0
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL83
+LABEL58:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Combat Level:"
+   sconst                 ""
+   iconst                 3386
+   sconst                 "<col=0dc10d>"
+   get_varc_int           52
+   tostring              
+   sconst                 "</col>"
+   join_string            3
+   iload                  2
+   iload                  3
+   iconst                 0
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+LABEL83:
+   iload                  4
+   istore                 10
+   iload                  0
+   iload                  8
+   cc_find               
+   iconst                 1
+   if_icmpeq              LABEL91
+   jump                   LABEL109
+LABEL91:
+   iconst                 3893
+   iconst                 -2147483645
+   iconst                 -2147483643
+   iload                  9
+   iload                  7
+   iconst                 0
+   iload                  11
+   iconst                 494
+   iconst                 0
+   iconst                 2
+   iconst                 1
+   iconst                 3
+   iconst                 5
+   iconst                 6
+   iconst                 4
+   iconst                 7
+   sconst                 "iiiiiiiY"
+   cc_setonstattransmit  
+LABEL109:
+   iload                  12
+   iconst                 24
+   iconst                 99
+   multiply              
+   if_icmpeq              LABEL115
+   jump                   LABEL141
+LABEL115:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Total Level:"
+   sconst                 ""
+   iconst                 3387
+   sconst                 "<col=0dc10d>"
+   iload                  12
+   tostring              
+   sconst                 "</col>"
+   join_string            3
+   iload                  2
+   iload                  3
+   iconst                 1
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL166
+LABEL141:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Total Level:"
+   sconst                 ""
+   iconst                 3387
+   sconst                 "<col=0dc10d>"
+   iload                  12
+   tostring              
+   sconst                 "</col>"
+   join_string            3
+   iload                  2
+   iload                  3
+   iconst                 1
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+LABEL166:
+   iload                  0
+   iload                  8
+   cc_find               
+   iconst                 1
+   if_icmpeq              LABEL172
+   jump                   LABEL182
+LABEL172:
+   iconst                 3946
+   iconst                 -2147483645
+   iconst                 -2147483643
+   iload                  9
+   iload                  7
+   iload                  10
+   iload                  11
+   iconst                 494
+   sconst                 "iiiiiii"
+   cc_setonstattransmit  
+LABEL182:
+   iconst                 0
+   istore                 4
+   iconst                 26
+   istore                 7
+   invoke                 5035
+   lstore                
+   invoke                 5036
+   lstore                 1
+   lload                 
+   lload                  1
+   if_lcmpge              LABEL194
+   jump                   LABEL217
+LABEL194:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  6
+   iload                  7
+   iconst                 3388
+   sconst                 "<long_0="
+   lload                 
+   4125                  
+   sconst                 ">Total XP: <col=0dc10d><long_0:spacer></col>"
+   join_string            3
+   sconst                 ""
+   iload                  2
+   iload                  3
+   iconst                 494
+   iconst                 494
+   invoke                 3949
+   istore                 9
+   istore                 8
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL239
+LABEL217:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  6
+   iload                  7
+   iconst                 3388
+   sconst                 "<long_0="
+   lload                 
+   4125                  
+   sconst                 ">Total XP: <col=0dc10d><long_0:spacer></col>"
+   join_string            3
+   sconst                 ""
+   iload                  2
+   iload                  3
+   iconst                 494
+   iconst                 494
+   invoke                 3949
+   istore                 9
+   istore                 8
+   istore                 5
+   istore                 3
+   istore                 2
+LABEL239:
+   iload                  0
+   iload                  8
+   cc_find               
+   iconst                 1
+   if_icmpeq              LABEL245
+   jump                   LABEL253
+LABEL245:
+   iconst                 3427
+   iconst                 -2147483645
+   iconst                 -2147483643
+   iload                  9
+   iload                  7
+   iconst                 494
+   sconst                 "iiiii"
+   cc_setonstattransmit  
+LABEL253:
+   iconst                 52
+   istore                 7
+   invoke                 5849
+   iconst                 1
+   if_icmpeq              LABEL259
+   jump                   LABEL287
+LABEL259:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Speedrun Points:"
+   sconst                 "Quest List"
+   iconst                 835
+   sconst                 "<int_0="
+   get_varp               3365
+   iconst                 800000
+   invoke                 1046
+   tostring              
+   sconst                 "><col=0dc10d><int_0:spacer></col>"
+   join_string            3
+   iload                  2
+   iload                  3
+   iconst                 0
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL348
+LABEL287:
+   get_varp               101
+   get_varbit             1782
+   if_icmpeq              LABEL291
+   jump                   LABEL320
+LABEL291:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Quests Completed:"
+   sconst                 "Quest List"
+   iconst                 835
+   sconst                 "<col=0dc10d>"
+   get_varbit             6347
+   tostring              
+   sconst                 "/"
+   get_varbit             11877
+   tostring              
+   sconst                 "</col>"
+   join_string            5
+   iload                  2
+   iload                  3
+   iconst                 0
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL348
+LABEL320:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Quests Completed:"
+   sconst                 "Quest List"
+   iconst                 835
+   sconst                 "<col=0dc10d>"
+   get_varbit             6347
+   tostring              
+   sconst                 "/"
+   get_varbit             11877
+   tostring              
+   sconst                 "</col>"
+   join_string            5
+   iload                  2
+   iload                  3
+   iconst                 0
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+LABEL348:
+   iload                  13
+   iload                  14
+   if_icmpeq              LABEL352
+   jump                   LABEL381
+LABEL352:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Achievements Completed:"
+   sconst                 "Achievement Diaries"
+   iconst                 836
+   sconst                 "<col=0dc10d>"
+   iload                  13
+   tostring              
+   sconst                 "/"
+   iload                  14
+   tostring              
+   sconst                 "</col>"
+   join_string            5
+   iload                  2
+   iload                  3
+   iconst                 1
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL409
+LABEL381:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Achievements Completed:"
+   sconst                 "Achievement Diaries"
+   iconst                 836
+   sconst                 "<col=0dc10d>"
+   iload                  13
+   tostring              
+   sconst                 "/"
+   iload                  14
+   tostring              
+   sconst                 "</col>"
+   join_string            5
+   iload                  2
+   iload                  3
+   iconst                 1
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+LABEL409:
+   iconst                 0
+   istore                 4
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Combat Tasks Completed:"
+   sconst                 "Overview"
+   iconst                 3389
+   sconst                 "<col=0dc10d>"
+   invoke                 4765
+   tostring              
+   sconst                 "/"
+   invoke                 4766
+   tostring              
+   sconst                 "</col>"
+   join_string            5
+   iload                  2
+   iload                  3
+   iconst                 0
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+   iload                  1
+   iload                  3
+   iconst                 1
+   sub                   
+   cc_find               
+   iconst                 1
+   if_icmpeq              LABEL447
+   jump                   LABEL456
+LABEL447:
+   iconst                 2
+   sconst                 "Bosses"
+   cc_setop              
+   iconst                 3
+   sconst                 "Tasks"
+   cc_setop              
+   iconst                 4
+   sconst                 "Rewards"
+   cc_setop              
+LABEL456:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  4
+   iload                  6
+   iload                  7
+   sconst                 "Collections Logged:"
+   sconst                 "Collection Log"
+   iconst                 3390
+   sconst                 "<col=0dc10d>"
+   get_varp               4612
+   tostring              
+   sconst                 "/"
+   get_varp               2944
+   tostring              
+   sconst                 "</col>"
+   join_string            5
+   iload                  2
+   iload                  3
+   iconst                 1
+   invoke                 3950
+   istore                 9
+   istore                 8
+   istore                 11
+   istore                 4
+   istore                 5
+   istore                 3
+   istore                 2
+   iload                  1
+   iload                  3
+   iconst                 1
+   sub                   
+   cc_find               
+   iconst                 1
+   if_icmpeq              LABEL492
+   jump                   LABEL495
+LABEL492:
+   iconst                 2
+   sconst                 "Collection Overview"
+   cc_setop              
+LABEL495:
+   iconst                 24
+   istore                 7
+   sconst                 "Time Played:"
+   ostore                 0
+   get_varbit             12933
+   iconst                 1
+   if_icmpeq              LABEL503
+   jump                   LABEL528
+LABEL503:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  6
+   iload                  7
+   iconst                 -1
+   oload                  0
+   sconst                 " <col=0dc10d>"
+   get_varc_int           526
+   iconst                 1
+   invoke                 494
+   sconst                 "</col>"
+   join_string            4
+   sconst                 "Hide"
+   iload                  2
+   iload                  3
+   iconst                 494
+   iconst                 494
+   invoke                 3949
+   istore                 9
+   istore                 8
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL573
+LABEL528:
+   invoke                 1972
+   iconst                 1
+   if_icmpeq              LABEL532
+   jump                   LABEL553
+LABEL532:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  6
+   iload                  7
+   iconst                 -1
+   oload                  0
+   sconst                 " Tap to reveal."
+   join_string            2
+   sconst                 "Reveal"
+   iload                  2
+   iload                  3
+   iconst                 494
+   iconst                 494
+   invoke                 3949
+   istore                 9
+   istore                 8
+   istore                 5
+   istore                 3
+   istore                 2
+   jump                   LABEL573
+LABEL553:
+   iload                  0
+   iload                  1
+   iload                  5
+   iload                  6
+   iload                  7
+   iconst                 -1
+   oload                  0
+   sconst                 " Click to reveal."
+   join_string            2
+   sconst                 "Reveal"
+   iload                  2
+   iload                  3
+   iconst                 494
+   iconst                 494
+   invoke                 3949
+   istore                 9
+   istore                 8
+   istore                 5
+   istore                 3
+   istore                 2
+LABEL573:
+   iconst                 0
+   return                

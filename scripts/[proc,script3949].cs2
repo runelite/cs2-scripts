@@ -1,5 +1,5 @@
 // 3949
-[proc,script3949](component $component0, component $component1, int $int2, int $int3, int $int4, graphic $graphic5, string $string0, string $string1, int $int6, int $int7, graphic $graphic8, fontmetrics $fontmetrics9)(int, int, int, int, int)
+[proc,script3949](component $component0, component $component1, int $int2, int $int3, int $int4, graphic $graphic5, int $int6, int $int7, graphic $graphic8, fontmetrics $fontmetrics9, string $string0, string $string1)(int, int, int, int, int)
 $int6 = ~script3953($component0, $int6, $int4, if_getwidth($component0), 0, $int2, 0);
 $int7 = ~script3952($component1, 0, $int2, if_getwidth($component0), $int4, $string1, $int7);
 .cc_create($component0, ^iftype_text, $int6, false);
@@ -10,7 +10,7 @@ $int7 = ~script3952($component1, 0, $int2, if_getwidth($component0), $int4, $str
 .cc_settextalign(^settextalign_centre, ^settextalign_centre, 0);
 .cc_settextshadow(true);
 .cc_settext($string0);
-if (string_length($string1) > 0 & ~on_mobile = false) {
+if (string_length($string1) > 0 & ~on_mobile = 0) {
 	cc_setonmouseover("cc_colour_swapper($component0, $int6, ^white)");
 	cc_setonmouseleave("cc_colour_swapper($component0, $int6, 0xff9933)");
 }

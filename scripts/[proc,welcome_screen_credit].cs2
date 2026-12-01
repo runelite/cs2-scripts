@@ -16,7 +16,7 @@ if (%account_credit > 1) {
 if (%varcint226 = 0 & %account_credit <= 3 & %varcint103 = 1) {
 	$string0 = "<$string0><br><col=ff9040>Renew now to avoid losing your</col><br><col=ff9040>membership status!</col>";
 }
-if (~on_mobile = false) {
+if (~on_mobile = 0) {
 	if_setonmouserepeat("comp_sethide(false, $component2)", $component0);
 	if_setonmouseleave("comp_sethide(true, $component2)", $component0);
 }

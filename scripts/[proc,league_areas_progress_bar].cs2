@@ -94,7 +94,7 @@ if (cc_find($component0, 0) = false) {
 					} else {
 						$string0 = "Area unlocked at <tostring($int15)> tasks.";
 					}
-					if (~on_mobile = true) {
+					if (~on_mobile = 1) {
 						cc_setop(1, "Show Threshold");
 						cc_setonop("league_progress_bar_mobile_tooltip(event_com, event_comsubid, $component1, $string0, 512)");
 					} else {
@@ -159,7 +159,7 @@ if ($comsubid10 ! -1 & cc_find($component0, $comsubid10) = true) {
 			if (%league_tutorial_completed < 7) {
 				cc_settext("You have completed enough tasks to unlock your next area!");
 			} else {
-				cc_settext("<~text_device("Click", "Tap")> here to select your next area!");
+				cc_settext("<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> here to select your next area!");
 				if_setop(1, "View", $component0);
 				if_setopbase("<col=ff981f>Areas</col>", $component0);
 			}

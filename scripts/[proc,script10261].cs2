@@ -5,7 +5,7 @@ def_component $component1 = hc_summary:primary_content;
 ~thinbox_light($component0, 0);
 def_int $int2 = 0;
 def_int $int3 = 0;
-$int3 = ~script10277($component1, $int3, ~text_device("Click stat to expand", "Tap stat to expand"));
+$int3 = ~script10277($component1, $int3, "<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click stat to expand,Tap stat to expand>");
 def_int $int4 = 20;
 if_setscrollpos(0, 0, $component1);
 if ($int4 > if_getheight($component1)) {

@@ -1,30 +1,142 @@
-// 396
-[clientscript,stats_skilltotal](component $com_stats_com_320, component $com_stats_tooltip1)
-def_int $int2 = ~stat_totallevel;
-if_setonvartransmit("stats_skilltotal($com_stats_com_320, $com_stats_tooltip1){league_reusable_protected_1, content_restriction_temp_1}", $com_stats_com_320);
-if_settext("Total level: <tostring($int2)>", $com_stats_com_320);
-if_clearops($com_stats_com_320);
-def_string $string0 = "";
-def_string $string1 = "";
-if (map_members = true | %varcint103 = 1) {
-	$string0 = "Total XP:";
-	$string1 = ~stats_tostring_totalxp(~stats_totalxp);
-} else {
-	$string0 = "Total XP:|Free Total Level:";
-	$string1 = "<~stats_tostring_totalxp(~stats_totalxp)>|<tostring(~stat_f2plevel)>";
-}
-if (~league_relic_active(equilibrium_1736) = 1) {
-	$string0 = append($string0, "|<~script7699>");
-	$string1 = append($string1, "<int_0=<tostring(~script7698(null))>>|<int_0:spacer>");
-}
-if (~on_mobile = true) {
-	if_setop(1, "Toggle Total XP", $com_stats_com_320);
-	if_setonop("stats_op(event_op, event_com, -1, $com_stats_tooltip1, $string0, $string1, p12_full)", $com_stats_com_320);
-	if (%varcint218 = $com_stats_com_320 & %varcint217 = -1) {
-		~script2344($com_stats_com_320, -1, $com_stats_tooltip1, $string0, $string1, p12_full);
-	}
-} else {
-	if_setonmouserepeat("script992(event_com, -1, $com_stats_tooltip1, $string0, $string1, p12_full, calc(25 / 5))", $com_stats_com_320);
-	if_setonmouseleave("deltooltip($com_stats_tooltip1)", $com_stats_com_320);
-	%varcint2 = 0;
-}
+java.lang.IllegalStateException: Opcode 4125 in script 396 not implemented
+
+.id                       396
+.int_arg_count            2
+.long_arg_count           0
+.obj_arg_count            0
+   invoke                 1007
+   istore                 2
+   iconst                 396
+   iload                  0
+   iload                  1
+   iconst                 3278
+   iconst                 4940
+   iconst                 2
+   sconst                 "iiY"
+   iload                  0
+   if_setonvartransmit   
+   sconst                 "Total level: "
+   iload                  2
+   tostring              
+   join_string            2
+   iload                  0
+   if_settext            
+   iload                  0
+   if_clearops           
+   sconst                 ""
+   ostore                 0
+   sconst                 ""
+   ostore                 1
+   map_members           
+   iconst                 1
+   if_icmpeq              LABEL30
+   get_varc_int           103
+   iconst                 1
+   if_icmpeq              LABEL30
+   jump                   LABEL39
+LABEL30:
+   sconst                 "Total XP:"
+   ostore                 0
+   sconst                 "<long_0="
+   invoke                 5035
+   4125                  
+   sconst                 "><long_0:spacer>"
+   join_string            3
+   ostore                 1
+   jump                   LABEL49
+LABEL39:
+   sconst                 "Total XP:|Free Total Level:"
+   ostore                 0
+   sconst                 "<long_0="
+   invoke                 5035
+   4125                  
+   sconst                 "><long_0:spacer>|"
+   invoke                 1320
+   tostring              
+   join_string            4
+   ostore                 1
+LABEL49:
+   iconst                 1736
+   invoke                 3697
+   iconst                 1
+   if_icmpeq              LABEL54
+   jump                   LABEL69
+LABEL54:
+   oload                  0
+   sconst                 "|"
+   invoke                 7699
+   join_string            2
+   append                
+   ostore                 0
+   oload                  1
+   sconst                 "|<int_0="
+   iconst                 -1
+   invoke                 7698
+   tostring              
+   sconst                 "><int_0:spacer>"
+   join_string            3
+   append                
+   ostore                 1
+LABEL69:
+   invoke                 1972
+   iconst                 1
+   if_icmpeq              LABEL73
+   jump                   LABEL104
+LABEL73:
+   iconst                 1
+   sconst                 "Toggle Total XP"
+   iload                  0
+   if_setop              
+   iconst                 2367
+   iconst                 -2147483644
+   iconst                 -2147483645
+   iconst                 -1
+   iload                  1
+   oload                  0
+   oload                  1
+   iconst                 495
+   sconst                 "iiiissi"
+   iload                  0
+   if_setonop            
+   get_varc_int           218
+   iload                  0
+   if_icmpeq              LABEL92
+   jump                   LABEL103
+LABEL92:
+   get_varc_int           217
+   iconst                 -1
+   if_icmpeq              LABEL96
+   jump                   LABEL103
+LABEL96:
+   iload                  0
+   iconst                 -1
+   iload                  1
+   oload                  0
+   oload                  1
+   iconst                 495
+   invoke                 2344
+LABEL103:
+   jump                   LABEL124
+LABEL104:
+   iconst                 992
+   iconst                 -2147483645
+   iconst                 -1
+   iload                  1
+   oload                  0
+   oload                  1
+   iconst                 495
+   iconst                 25
+   iconst                 5
+   div                   
+   sconst                 "iiissii"
+   iload                  0
+   if_setonmouserepeat   
+   iconst                 40
+   iload                  1
+   sconst                 "i"
+   iload                  0
+   if_setonmouseleave    
+   iconst                 0
+   set_varc_int           2
+LABEL124:
+   return                

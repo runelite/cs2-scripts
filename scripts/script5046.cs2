@@ -1,0 +1,81 @@
+java.lang.IllegalStateException: Opcode 66 in script 5046 not implemented
+
+.id                       5046
+.int_arg_count            0
+.long_arg_count           2
+.obj_arg_count            0
+   lload                  1
+   lconst                 0
+   if_lcmpeq              LABEL4
+   jump                   LABEL6
+LABEL4:
+   lload                 
+   return                
+LABEL6:
+   lload                 
+   lconst                 0
+   if_lcmpeq              LABEL10
+   jump                   LABEL12
+LABEL10:
+   lload                  1
+   return                
+LABEL12:
+   lload                  1
+   lconst                 0
+   if_lcmpgt              LABEL16
+   jump                   LABEL35
+LABEL16:
+   lload                 
+   lconst                 9223372036854775807
+   if_lcmpeq              LABEL20
+   jump                   LABEL22
+LABEL20:
+   lconst                 9223372036854775807
+   return                
+LABEL22:
+   lload                 
+   lconst                 0
+   if_lcmpgt              LABEL26
+   jump                   LABEL34
+LABEL26:
+   lconst                 9223372036854775807
+   lload                 
+   4038                  
+   lload                  1
+   if_lcmplt              LABEL32
+   jump                   LABEL34
+LABEL32:
+   lconst                 9223372036854775807
+   return                
+LABEL34:
+   jump                   LABEL53
+LABEL35:
+   lload                 
+   lconst                 -9223372036854775808
+   if_lcmpeq              LABEL39
+   jump                   LABEL41
+LABEL39:
+   lconst                 -9223372036854775808
+   return                
+LABEL41:
+   lload                 
+   lconst                 0
+   if_lcmplt              LABEL45
+   jump                   LABEL53
+LABEL45:
+   lconst                 -9223372036854775808
+   lload                 
+   4038                  
+   lload                  1
+   if_lcmpgt              LABEL51
+   jump                   LABEL53
+LABEL51:
+   lconst                 -9223372036854775808
+   return                
+LABEL53:
+   lload                 
+   lload                  1
+   4037                  
+   return                
+   lconst                 -1
+   return                

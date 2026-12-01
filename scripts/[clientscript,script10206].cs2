@@ -12,11 +12,11 @@ if (%varcint1592 > 0 & enum(int, boolean, enum_2730, if_param(param_2357, $compo
 			cc_settext(%varcstring1588);
 		} else {
 			cc_settextfont(p11_full);
-			cc_settext("<~text_device("Click", "Tap")> here to type");
+			cc_settext("<bool_m=<tostring(~on_mobile)>><cond,!bool_m,Click,Tap> here to type");
 		}
 		.cc_setcolour(^white);
 		.cc_settrans(255);
-		if (~on_mobile = false) {
+		if (~on_mobile = 0) {
 			.cc_setonmouserepeat("cc_settrans(event_com, event_comsubid, 235, null)");
 			.cc_setonmouseleave("cc_settrans(event_com, event_comsubid, 255, null)");
 		}

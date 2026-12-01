@@ -24,19 +24,21 @@ LABEL11:
    4040                  
    lload                 
    if_lcmpgt              LABEL19
-   jump                   LABEL26
+   jump                   LABEL28
 LABEL19:
+   sconst                 "<long_0="
    lload                 
    lload                  1
    4039                  
-   sconst                 ","
-   4126                  
+   4125                  
+   sconst                 "><long_0:spacer>"
+   join_string            3
    ostore                 4
-   jump                   LABEL28
-LABEL26:
+   jump                   LABEL30
+LABEL28:
    sconst                 "Lots!"
    ostore                 4
-LABEL28:
+LABEL30:
    oload                  0
    oload                  3
    oload                  1
@@ -48,37 +50,37 @@ LABEL28:
    ostore                 0
    lload                  1
    lconst                 1
-   if_lcmpgt              LABEL41
-   jump                   LABEL54
-LABEL41:
+   if_lcmpgt              LABEL43
+   jump                   LABEL56
+LABEL43:
    lload                 
    lconst                 0
-   if_lcmpgt              LABEL45
-   jump                   LABEL54
-LABEL45:
+   if_lcmpgt              LABEL47
+   jump                   LABEL56
+LABEL47:
    oload                  0
-   sconst                 " ("
-   sconst                 "<col=ef1020>"
+   sconst                 "<long_0="
    lload                 
-   sconst                 ","
-   4126                  
-   sconst                 "</col>ea)"
-   join_string            5
+   4125                  
+   sconst                 "> ("
+   sconst                 "<col=ef1020>"
+   sconst                 "<long_0:spacer></col>ea)"
+   join_string            6
    ostore                 0
-LABEL54:
+LABEL56:
    oload                  0
    removetags            
    string_length         
    iconst                 80
-   if_icmplt              LABEL60
-   jump                   LABEL63
-LABEL60:
+   if_icmplt              LABEL62
+   jump                   LABEL65
+LABEL62:
    oload                  0
    return                
-   jump                   LABEL65
-LABEL63:
+   jump                   LABEL67
+LABEL65:
    oload                  2
    return                
-LABEL65:
+LABEL67:
    sconst                 ""
    return                

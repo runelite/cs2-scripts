@@ -64,9 +64,15 @@ LABEL46:
    istore                 9
    sconst                 ","
    ostore                 0
-   sconst                 ""
+   iconst                 115
+   iconst                 0
+   iconst                 -1
+   8022                  
    ostore                 1
-   sconst                 ""
+   iconst                 115
+   iconst                 0
+   iconst                 -1
+   8022                  
    ostore                 2
    sconst                 ""
    ostore                 3
@@ -90,9 +96,9 @@ LABEL46:
    istore                 18
    iload                  7
    iconst                 -1
-   if_icmpne              LABEL78
-   jump                   LABEL205
-LABEL78:
+   if_icmpne              LABEL84
+   jump                   LABEL242
+LABEL84:
    iconst                 1
    istore                 9
    iconst                 83
@@ -111,18 +117,18 @@ LABEL78:
    istore                 12
    iload                  11
    iconst                 -1
-   if_icmpeq              LABEL98
-   jump                   LABEL149
-LABEL98:
+   if_icmpeq              LABEL104
+   jump                   LABEL177
+LABEL104:
    iload                  12
    iload                  10
    sub                   
    istore                 15
    iload                  15
    iconst                 0
-   if_icmpge              LABEL106
-   jump                   LABEL136
-LABEL106:
+   if_icmpge              LABEL112
+   jump                   LABEL162
+LABEL112:
    sconst                 "<int_0="
    iload                  15
    tostring              
@@ -134,29 +140,50 @@ LABEL106:
    join_string            2
    iload                  2
    if_settext            
+   oload                  1
    iconst                 83
    iconst                 115
    iconst                 680
    iload                  7
    enum                  
-   sconst                 " tracker:|Tracking from:|Total XP:"
+   sconst                 " tracker:"
    join_string            2
-   ostore                 1
+   iconst                 2
+   8024                  
+   oload                  2
    oload                  3
-   sconst                 "<int_0="
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "Tracking from:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_1="
    iload                  10
    tostring              
-   sconst                 "><int_1="
+   sconst                 "><int_1:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "Total XP:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_2="
    iload                  12
    tostring              
-   sconst                 ">|<int_0:spacer>|<int_1:spacer>"
-   join_string            6
-   ostore                 2
-   jump                   LABEL148
-LABEL136:
+   sconst                 "><int_2:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   jump                   LABEL176
+LABEL162:
    sconst                 "N/A"
    iload                  2
    if_settext            
+   oload                  1
    sconst                 "Your "
    iconst                 83
    iconst                 115
@@ -165,10 +192,11 @@ LABEL136:
    enum                  
    sconst                 " tracker is invalid.<br>Set a lower starting point."
    join_string            3
-   ostore                 1
-LABEL148:
-   jump                   LABEL204
-LABEL149:
+   iconst                 2
+   8024                  
+LABEL176:
+   jump                   LABEL241
+LABEL177:
    sconst                 "<int_0="
    iload                  12
    tostring              
@@ -181,11 +209,25 @@ LABEL149:
    iload                  7
    stat_base             
    istore                 13
+   oload                  1
+   iconst                 83
+   iconst                 115
+   iconst                 680
+   iload                  7
+   enum                  
+   sconst                 " XP:"
+   join_string            2
+   iconst                 2
+   8024                  
+   oload                  2
+   oload                  3
+   iconst                 2
+   8024                  
    iload                  13
    iconst                 99
-   if_icmplt              LABEL165
-   jump                   LABEL194
-LABEL165:
+   if_icmplt              LABEL207
+   jump                   LABEL241
+LABEL207:
    iconst                 105
    iconst                 105
    iconst                 256
@@ -194,60 +236,50 @@ LABEL165:
    add                   
    enum                  
    istore                 14
-   iconst                 83
-   iconst                 115
-   iconst                 680
-   iload                  7
-   enum                  
-   sconst                 " XP:|@ttip_list@Next level:</col>|Remaining:"
-   join_string            2
-   ostore                 1
-   oload                  3
-   sconst                 "<int_0="
+   oload                  1
+   sconst                 "@ttip_list@Next level:</col>"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_1="
    iload                  14
    tostring              
-   sconst                 "><int_1="
+   sconst                 ">@ttip_list@<int_1:spacer></col>"
+   join_string            3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "Remaining:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_2="
    iload                  14
    iload                  12
    sub                   
    tostring              
-   sconst                 ">|@ttip_list@<int_0:spacer></col>|<int_1:spacer>"
-   join_string            6
-   ostore                 2
-   jump                   LABEL204
-LABEL194:
-   iconst                 83
-   iconst                 115
-   iconst                 680
-   iload                  7
-   enum                  
-   sconst                 " XP:"
-   join_string            2
-   ostore                 1
-   oload                  3
-   ostore                 2
-LABEL204:
-   jump                   LABEL361
-LABEL205:
+   sconst                 "><int_2:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+LABEL241:
+   jump                   LABEL442
+LABEL242:
    get_varbit             4697
    iconst                 30
-   if_icmpeq              LABEL209
-   jump                   LABEL222
-LABEL209:
+   if_icmpeq              LABEL246
+   jump                   LABEL255
+LABEL246:
    iconst                 -1
    iload                  1
    if_setgraphic         
    sconst                 ""
    iload                  2
    if_settext            
-   sconst                 ""
-   sconst                 ""
-   ostore                 2
-   ostore                 1
    iload                  6
    invoke                 41
-   jump                   LABEL361
-LABEL222:
+   jump                   LABEL442
+LABEL255:
    iconst                 1
    istore                 9
    iconst                 222
@@ -258,9 +290,9 @@ LABEL222:
    istore                 17
    get_varp               1252
    iconst                 -1
-   if_icmpeq              LABEL234
-   jump                   LABEL350
-LABEL234:
+   if_icmpeq              LABEL267
+   jump                   LABEL423
+LABEL267:
    iload                  16
    iconst                 1000
    mod                   
@@ -277,9 +309,9 @@ LABEL234:
    istore                 18
    iload                  18
    get_varp               1228
-   if_icmpgt              LABEL252
-   jump                   LABEL300
-LABEL252:
+   if_icmpgt              LABEL285
+   jump                   LABEL352
+LABEL285:
    sconst                 "<long_0="
    iload                  18
    4044                  
@@ -300,48 +332,67 @@ LABEL252:
    join_string            2
    iload                  2
    if_settext            
-   sconst                 "Total XP tracker:|Tracking from:|Total XP:"
-   ostore                 1
+   oload                  1
+   sconst                 "Total XP tracker:"
+   iconst                 2
+   8024                  
+   oload                  2
+   oload                  3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "Tracking from:"
+   iconst                 2
+   8024                  
    get_varp               1228
    iconst                 0
-   if_icmpgt              LABEL278
-   jump                   LABEL292
-LABEL278:
-   oload                  3
-   sconst                 "<long_0="
+   if_icmpgt              LABEL321
+   jump                   LABEL333
+LABEL321:
+   oload                  2
+   sconst                 "<long_1="
    get_varp               1228
    4044                  
    lconst                 1000
    4039                  
    4125                  
-   sconst                 ">|<long_0:spacer>|"
-   iload                  17
-   iload                  16
-   invoke                 1009
-   join_string            5
-   ostore                 2
-   jump                   LABEL299
-LABEL292:
-   oload                  3
-   sconst                 "|0|"
-   iload                  17
-   iload                  16
-   invoke                 1009
+   sconst                 "><long_1:spacer>"
    join_string            3
-   ostore                 2
-LABEL299:
-   jump                   LABEL349
-LABEL300:
+   iconst                 2
+   8024                  
+   jump                   LABEL337
+LABEL333:
+   oload                  2
+   sconst                 "0"
+   iconst                 2
+   8024                  
+LABEL337:
+   oload                  1
+   sconst                 "Total XP:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<long_2="
+   iload                  17
+   iload                  16
+   invoke                 5037
+   4125                  
+   sconst                 "><long_2:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   jump                   LABEL422
+LABEL352:
    iload                  18
    get_varp               1228
-   if_icmpeq              LABEL304
-   jump                   LABEL344
-LABEL304:
+   if_icmpeq              LABEL356
+   jump                   LABEL415
+LABEL356:
    iload                  15
    iconst                 0
-   if_icmpge              LABEL308
-   jump                   LABEL344
-LABEL308:
+   if_icmpge              LABEL360
+   jump                   LABEL415
+LABEL360:
    iload                  15
    tostring              
    ostore                 3
@@ -350,81 +401,114 @@ LABEL308:
    join_string            2
    iload                  2
    if_settext            
-   sconst                 "Total XP tracker:|Tracking from:|Total XP:"
-   ostore                 1
+   oload                  1
+   sconst                 "Total XP tracker:"
+   iconst                 2
+   8024                  
+   oload                  2
+   oload                  3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "Tracking from:"
+   iconst                 2
+   8024                  
    get_varp               1228
    iconst                 0
-   if_icmpgt              LABEL322
-   jump                   LABEL336
-LABEL322:
-   oload                  3
+   if_icmpgt              LABEL384
+   jump                   LABEL396
+LABEL384:
+   oload                  2
    sconst                 "<long_0="
    get_varp               1228
    4044                  
    lconst                 1000
    4039                  
    4125                  
-   sconst                 ">|<long_0:spacer>|"
-   iload                  17
-   iload                  16
-   invoke                 1009
-   join_string            5
-   ostore                 2
-   jump                   LABEL343
-LABEL336:
-   oload                  3
-   sconst                 "|0|"
-   iload                  17
-   iload                  16
-   invoke                 1009
+   sconst                 "><long_0:spacer>"
    join_string            3
-   ostore                 2
-LABEL343:
-   jump                   LABEL349
-LABEL344:
+   iconst                 2
+   8024                  
+   jump                   LABEL400
+LABEL396:
+   oload                  2
+   sconst                 "0"
+   iconst                 2
+   8024                  
+LABEL400:
+   oload                  1
+   sconst                 "Total XP:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<long_1="
+   iload                  17
+   iload                  16
+   invoke                 5037
+   4125                  
+   sconst                 "><long_1:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   jump                   LABEL422
+LABEL415:
    sconst                 "N/A"
    iload                  2
    if_settext            
+   oload                  1
    sconst                 "Your Total XP tracker is invalid.<br>Set a lower starting point."
-   ostore                 1
-LABEL349:
-   jump                   LABEL361
-LABEL350:
+   iconst                 2
+   8024                  
+LABEL422:
+   jump                   LABEL442
+LABEL423:
+   sconst                 "<long_0="
    iload                  17
    iload                  16
-   invoke                 1009
+   invoke                 5037
+   4125                  
+   sconst                 "><long_0:spacer>"
+   join_string            3
    ostore                 3
    oload                  3
    iload                  2
    if_settext            
+   oload                  1
    sconst                 "Total XP:"
-   ostore                 1
+   iconst                 2
+   8024                  
+   oload                  2
    oload                  3
-   ostore                 2
-LABEL361:
+   iconst                 2
+   8024                  
+LABEL442:
    iload                  2
    if_getlayer           
    istore                 19
    oload                  2
+   sconst                 "|"
+   8019                  
    oload                  1
+   sconst                 "|"
+   8019                  
    iload                  6
    iload                  19
    iload                  0
    invoke                 2504
    invoke                 1972
    iconst                 1
-   if_icmpeq              LABEL374
-   jump                   LABEL378
-LABEL374:
+   if_icmpeq              LABEL459
+   jump                   LABEL463
+LABEL459:
    iload                  9
    iload                  19
    if_setnoclickthrough  
-   jump                   LABEL381
-LABEL378:
+   jump                   LABEL466
+LABEL463:
    iconst                 0
    iload                  19
    if_setnoclickthrough  
-LABEL381:
+LABEL466:
    iconst                 0
    istore                 20
    iconst                 0
@@ -439,11 +523,21 @@ LABEL381:
    istore                 25
    iconst                 0
    istore                 26
+   iconst                 115
+   iconst                 0
+   iconst                 -1
+   8022                  
+   ostore                 1
+   iconst                 115
+   iconst                 0
+   iconst                 -1
+   8022                  
+   ostore                 2
    iload                  8
    iconst                 -1
-   if_icmpne              LABEL399
-   jump                   LABEL540
-LABEL399:
+   if_icmpne              LABEL494
+   jump                   LABEL693
+LABEL494:
    iconst                 1
    istore                 20
    iload                  8
@@ -455,14 +549,14 @@ LABEL399:
    istore                 10
    iload                  11
    iconst                 -1
-   if_icmpne              LABEL412
-   jump                   LABEL465
-LABEL412:
+   if_icmpne              LABEL507
+   jump                   LABEL588
+LABEL507:
    iload                  11
    iload                  10
-   if_icmpgt              LABEL416
-   jump                   LABEL465
-LABEL416:
+   if_icmpgt              LABEL511
+   jump                   LABEL588
+LABEL511:
    iload                  4
    iload                  10
    iload                  12
@@ -470,51 +564,79 @@ LABEL416:
    iconst                 1
    invoke                 1000
    istore                 21
+   oload                  1
    iconst                 83
    iconst                 115
    iconst                 680
    iload                  8
    enum                  
-   sconst                 " goal|@ttip_list@Start:</col>|Current:|@ttip_list@End:</col>"
+   sconst                 " goal"
    join_string            2
-   ostore                 1
+   iconst                 2
+   8024                  
+   oload                  2
+   iload                  21
+   invoke                 1001
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "@ttip_list@Start:</col>"
+   iconst                 2
+   8024                  
+   oload                  2
    sconst                 "<int_0="
    iload                  10
    tostring              
-   sconst                 "><int_1="
-   iload                  12
-   tostring              
-   sconst                 "><int_2="
-   iload                  11
-   tostring              
-   sconst                 ">"
-   iload                  21
-   invoke                 1001
-   sconst                 "|@ttip_list@<int_0:spacer></col>|<int_1:spacer>|@ttip_list@<int_2:spacer></col>"
-   join_string            9
-   ostore                 2
-   iload                  12
-   iload                  11
-   if_icmplt              LABEL450
-   jump                   LABEL464
-LABEL450:
+   sconst                 ">@ttip_list@<int_0:spacer></col>"
+   join_string            3
+   iconst                 2
+   8024                  
    oload                  1
-   sconst                 "|Remaining:"
-   append                
-   ostore                 1
+   sconst                 "Current:"
+   iconst                 2
+   8024                  
    oload                  2
-   sconst                 "<int_0="
+   sconst                 "<int_1="
+   iload                  12
+   tostring              
+   sconst                 "><int_1:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "@ttip_list@End:</col>"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_2="
+   iload                  11
+   tostring              
+   sconst                 ">@ttip_list@<int_2:spacer></col>"
+   join_string            3
+   iconst                 2
+   8024                  
+   iload                  12
+   iload                  11
+   if_icmplt              LABEL573
+   jump                   LABEL587
+LABEL573:
+   oload                  1
+   sconst                 "Remaining:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_3="
    iload                  11
    iload                  12
    sub                   
    tostring              
-   sconst                 ">|<int_0:spacer>"
+   sconst                 "><int_3:spacer>"
    join_string            3
-   append                
-   ostore                 2
-LABEL464:
-   jump                   LABEL539
-LABEL465:
+   iconst                 2
+   8024                  
+LABEL587:
+   jump                   LABEL692
+LABEL588:
    iload                  8
    stat_base             
    istore                 13
@@ -524,12 +646,12 @@ LABEL465:
    istore                 22
    iload                  22
    iconst                 99
-   if_icmpgt              LABEL476
-   jump                   LABEL478
-LABEL476:
+   if_icmpgt              LABEL599
+   jump                   LABEL601
+LABEL599:
    iconst                 99
    istore                 22
-LABEL478:
+LABEL601:
    iconst                 105
    iconst                 105
    iconst                 256
@@ -549,36 +671,63 @@ LABEL478:
    istore                 21
    iload                  13
    iconst                 99
-   if_icmplt              LABEL499
-   jump                   LABEL525
-LABEL499:
+   if_icmplt              LABEL622
+   jump                   LABEL674
+LABEL622:
+   oload                  1
    iconst                 83
    iconst                 115
    iconst                 680
    iload                  8
    enum                  
-   sconst                 "|Current XP:|@ttip_list@Next level:</col>|Remaining:"
-   join_string            2
-   ostore                 1
+   iconst                 2
+   8024                  
+   oload                  2
+   iload                  21
+   invoke                 1001
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "Current XP:"
+   iconst                 2
+   8024                  
+   oload                  2
    sconst                 "<int_0="
    iload                  12
    tostring              
-   sconst                 "><int_1="
+   sconst                 "><int_0:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "@ttip_list@Next level:</col>"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_1="
    iload                  14
    tostring              
-   sconst                 "><int_2="
+   sconst                 ">@ttip_list@<int_1:spacer></col>"
+   join_string            3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "Remaining:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<int_2="
    iload                  14
    iload                  12
    sub                   
    tostring              
-   sconst                 ">"
-   iload                  21
-   invoke                 1001
-   sconst                 "|<int_0:spacer>|@ttip_list@<int_1:spacer></col>|<int_2:spacer>"
-   join_string            9
-   ostore                 2
-   jump                   LABEL539
-LABEL525:
+   sconst                 "><int_2:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   jump                   LABEL692
+LABEL674:
+   oload                  1
    iconst                 83
    iconst                 115
    iconst                 680
@@ -586,21 +735,24 @@ LABEL525:
    enum                  
    sconst                 " XP:"
    join_string            2
-   ostore                 1
+   iconst                 2
+   8024                  
+   oload                  2
    sconst                 "<int_0="
    iload                  12
    tostring              
    sconst                 "><int_0:spacer>"
    join_string            3
-   ostore                 2
-LABEL539:
-   jump                   LABEL754
-LABEL540:
+   iconst                 2
+   8024                  
+LABEL692:
+   jump                   LABEL922
+LABEL693:
    get_varbit             4698
    iconst                 30
-   if_icmpeq              LABEL544
-   jump                   LABEL748
-LABEL544:
+   if_icmpeq              LABEL697
+   jump                   LABEL920
+LABEL697:
    iconst                 1
    istore                 20
    invoke                 1008
@@ -608,26 +760,26 @@ LABEL544:
    istore                 17
    get_varp               1252
    iconst                 -1
-   if_icmpne              LABEL553
-   jump                   LABEL734
-LABEL553:
+   if_icmpne              LABEL706
+   jump                   LABEL906
+LABEL706:
    get_varp               1252
    get_varp               1228
-   if_icmpgt              LABEL557
-   jump                   LABEL734
-LABEL557:
+   if_icmpgt              LABEL710
+   jump                   LABEL906
+LABEL710:
    iload                  17
    iconst                 2
-   if_icmplt              LABEL561
-   jump                   LABEL597
-LABEL561:
+   if_icmplt              LABEL714
+   jump                   LABEL750
+LABEL714:
    get_varp               1252
    iconst                 2147483647
    iconst                 1000
    div                   
-   if_icmple              LABEL567
-   jump                   LABEL597
-LABEL567:
+   if_icmple              LABEL720
+   jump                   LABEL750
+LABEL720:
    iload                  4
    get_varp               1228
    iconst                 1000
@@ -657,8 +809,8 @@ LABEL567:
    add                   
    sub                   
    istore                 24
-   jump                   LABEL669
-LABEL597:
+   jump                   LABEL822
+LABEL750:
    iload                  17
    iconst                 10
    iconst                 6
@@ -678,9 +830,9 @@ LABEL597:
    istore                 21
    iload                  25
    get_varp               1252
-   if_icmplt              LABEL618
-   jump                   LABEL669
-LABEL618:
+   if_icmplt              LABEL771
+   jump                   LABEL822
+LABEL771:
    get_varp               1252
    iload                  25
    sub                   
@@ -691,9 +843,9 @@ LABEL618:
    istore                 26
    iload                  26
    iconst                 0
-   if_icmpgt              LABEL630
-   jump                   LABEL655
-LABEL630:
+   if_icmpgt              LABEL783
+   jump                   LABEL808
+LABEL783:
    iload                  24
    iconst                 1
    sub                   
@@ -718,8 +870,8 @@ LABEL630:
    sub                   
    add                   
    istore                 24
-   jump                   LABEL669
-LABEL655:
+   jump                   LABEL822
+LABEL808:
    iload                  24
    iconst                 10
    iconst                 6
@@ -734,78 +886,97 @@ LABEL655:
    iconst                 1000
    multiply              
    istore                 24
-LABEL669:
-   sconst                 "Total XP goal|@ttip_list@Start:</col>|Current:|@ttip_list@End:</col>"
-   ostore                 1
-   get_varp               1228
-   iconst                 0
-   if_icmpgt              LABEL675
-   jump                   LABEL698
-LABEL675:
-   sconst                 "<long_0="
-   get_varp               1228
-   4044                  
-   lconst                 1000
-   4039                  
-   4125                  
-   sconst                 "><long_1="
-   get_varp               1252
-   4044                  
-   lconst                 1000
-   4039                  
-   4125                  
-   sconst                 ">"
-   iload                  21
-   invoke                 1001
-   sconst                 "|@ttip_list@<long_0:spacer></col>|"
-   iload                  17
-   iload                  16
-   invoke                 1009
-   sconst                 "|@ttip_list@<long_1:spacer></col>"
-   join_string            9
-   ostore                 2
-   jump                   LABEL714
-LABEL698:
-   sconst                 "<long_0="
-   get_varp               1252
-   4044                  
-   lconst                 1000
-   4039                  
-   4125                  
-   sconst                 ">"
-   iload                  21
-   invoke                 1001
-   sconst                 "|@ttip_list@0</col>|"
-   iload                  17
-   iload                  16
-   invoke                 1009
-   sconst                 "|@ttip_list@<long_0:spacer></col>"
-   join_string            7
-   ostore                 2
-LABEL714:
-   iload                  23
-   iconst                 0
-   if_icmpgt              LABEL721
-   iload                  24
-   iconst                 0
-   if_icmpgt              LABEL721
-   jump                   LABEL733
-LABEL721:
+LABEL822:
    oload                  1
-   sconst                 "|Remaining:"
-   append                
-   ostore                 1
+   sconst                 "Total XP goal"
+   iconst                 2
+   8024                  
    oload                  2
-   sconst                 "|"
+   iload                  21
+   invoke                 1001
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "@ttip_list@Start:</col>"
+   iconst                 2
+   8024                  
+   get_varp               1228
+   iconst                 0
+   if_icmpgt              LABEL839
+   jump                   LABEL851
+LABEL839:
+   oload                  2
+   sconst                 "<long_0="
+   get_varp               1228
+   4044                  
+   lconst                 1000
+   4039                  
+   4125                  
+   sconst                 ">@ttip_list@<long_0:spacer></col>"
+   join_string            3
+   iconst                 2
+   8024                  
+   jump                   LABEL855
+LABEL851:
+   oload                  2
+   sconst                 "@ttip_list@0</col>"
+   iconst                 2
+   8024                  
+LABEL855:
+   oload                  1
+   sconst                 "Current:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<long_1="
+   iload                  17
+   iload                  16
+   invoke                 5037
+   4125                  
+   sconst                 "><long_1:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+   oload                  1
+   sconst                 "@ttip_list@End:</col>"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<long_2="
+   get_varp               1252
+   4044                  
+   lconst                 1000
+   4039                  
+   4125                  
+   sconst                 ">@ttip_list@<long_2:spacer></col>"
+   join_string            3
+   iconst                 2
+   8024                  
+   iload                  23
+   iconst                 0
+   if_icmpgt              LABEL891
+   iload                  24
+   iconst                 0
+   if_icmpgt              LABEL891
+   jump                   LABEL905
+LABEL891:
+   oload                  1
+   sconst                 "Remaining:"
+   iconst                 2
+   8024                  
+   oload                  2
+   sconst                 "<long_3="
    iload                  23
    iload                  24
-   invoke                 1009
-   join_string            2
-   append                
-   ostore                 2
-LABEL733:
-   jump                   LABEL747
-LABEL734:
+   invoke                 5037
+   4125                  
+   sconst                 "><long_3:spacer>"
+   join_string            3
+   iconst                 2
+   8024                  
+LABEL905:
+   jump                   LABEL919
+LABEL906:
    iconst                 0
    iconst                 0
    iconst                 1
@@ -815,45 +986,45 @@ LABEL734:
    iconst                 6316128
    iload                  4
    if_setcolour          
+   oload                  1
    sconst                 "Use the setup menu to set a Total XP goal."
-   sconst                 ""
-   ostore                 2
-   ostore                 1
-LABEL747:
-   jump                   LABEL754
-LABEL748:
-   sconst                 ""
-   sconst                 ""
-   ostore                 2
-   ostore                 1
+   iconst                 2
+   8024                  
+LABEL919:
+   jump                   LABEL922
+LABEL920:
    iload                  6
    invoke                 41
-LABEL754:
+LABEL922:
    oload                  2
+   sconst                 "|"
+   8019                  
    oload                  1
+   sconst                 "|"
+   8019                  
    iload                  6
    iload                  3
    iload                  0
    invoke                 2504
    invoke                 1972
    iconst                 1
-   if_icmpeq              LABEL764
-   jump                   LABEL768
-LABEL764:
+   if_icmpeq              LABEL936
+   jump                   LABEL940
+LABEL936:
    iload                  20
    iload                  3
    if_setnoclickthrough  
-   jump                   LABEL771
-LABEL768:
+   jump                   LABEL943
+LABEL940:
    iconst                 0
    iload                  3
    if_setnoclickthrough  
-LABEL771:
+LABEL943:
    iload                  9
    iconst                 1
-   if_icmpeq              LABEL775
-   jump                   LABEL820
-LABEL775:
+   if_icmpeq              LABEL947
+   jump                   LABEL992
+LABEL947:
    iconst                 0
    iload                  19
    if_sethide            
@@ -871,9 +1042,9 @@ LABEL775:
    if_setsize            
    iload                  20
    iconst                 1
-   if_icmpeq              LABEL794
-   jump                   LABEL810
-LABEL794:
+   if_icmpeq              LABEL966
+   jump                   LABEL982
+LABEL966:
    iconst                 0
    iload                  3
    if_sethide            
@@ -889,8 +1060,8 @@ LABEL794:
    iconst                 0
    iload                  5
    if_setposition        
-   jump                   LABEL819
-LABEL810:
+   jump                   LABEL991
+LABEL982:
    iconst                 1
    iload                  3
    if_sethide            
@@ -900,14 +1071,14 @@ LABEL810:
    iconst                 0
    iload                  5
    if_setposition        
-LABEL819:
-   jump                   LABEL867
-LABEL820:
+LABEL991:
+   jump                   LABEL1039
+LABEL992:
    iload                  20
    iconst                 1
-   if_icmpeq              LABEL824
-   jump                   LABEL855
-LABEL824:
+   if_icmpeq              LABEL996
+   jump                   LABEL1027
+LABEL996:
    iconst                 0
    iload                  19
    if_sethide            
@@ -938,8 +1109,8 @@ LABEL824:
    iconst                 0
    iload                  5
    if_setposition        
-   jump                   LABEL867
-LABEL855:
+   jump                   LABEL1039
+LABEL1027:
    iconst                 1
    iload                  19
    if_sethide            
@@ -952,5 +1123,5 @@ LABEL855:
    iconst                 0
    iload                  5
    if_setposition        
-LABEL867:
+LABEL1039:
    return                

@@ -31,11 +31,10 @@ java.lang.IllegalStateException: Check failed.
    join_string            10
    set_array_int         
    iconst                 2
-   sconst                 "Once you have an axe, simply "
-   sconst                 "click"
-   sconst                 "tap"
-   invoke                 1971
-   sconst                 " a tree to start chopping! Basic trees provide one log before they are chopped down, but most higher level trees are chopped down after a certain amount of time, so you can gather as many logs as possible during that time."
+   sconst                 "<bool_m="
+   invoke                 1972
+   tostring              
+   sconst                 ">Once you have an axe, simply <cond,!bool_m,click,tap> a tree to start chopping! Basic trees provide one log before they are chopped down, but most higher level trees are chopped down after a certain amount of time, so you can gather as many logs as possible during that time."
    sconst                 "||::br||"
    sconst                 "For each other player chopping the same tree as you, you'll receive a bonus to your Woodcutting skill up to a maximum of ten other players. This gives you a higher chance to successfully chop a log from that tree, so seek out other lumberjacks to chop with!"
    join_string            5

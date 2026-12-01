@@ -9,6 +9,6 @@ if_setonvartransmit("welcome_screen_messages($com_welcome_screen_messages_area5,
 if_setonvartransmit("welcome_screen_credit($com_welcome_screen_membership_area4, $com_welcome_screen_credit8, $com_welcome_screen_membership_highlight9){account_credit, sidestone_keybindings_3}", $com_welcome_screen_credit8);
 ~script2218;
 if_setonvartransmit("script2217{if4}", $com_welcome_screen_content0);
-if_settext(~text_device("CLICK HERE TO PLAY", "TAP HERE TO PLAY"), $com_welcome_screen_clickhere_text2);
+if_settext("<bool_m=<tostring(~on_mobile)>><cond,!bool_m,CLICK HERE TO PLAY,TAP HERE TO PLAY>", $com_welcome_screen_clickhere_text2);
 ~script1188(struct_781);
 if_setopkey(1, ^key_escape, 0, welcome_screen:esckey);

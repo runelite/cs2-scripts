@@ -13,12 +13,12 @@ java.lang.IllegalStateException: Opcode 61 in script 1234 not implemented
    lload                 
    lconst                 0
    if_lcmpge              LABEL10
-   jump                   LABEL96
+   jump                   LABEL97
 LABEL10:
    iload                  0
    iconst                 0
    if_icmpgt              LABEL14
-   jump                   LABEL96
+   jump                   LABEL97
 LABEL14:
    lconst                 9223372036854775807
    iload                  0
@@ -41,43 +41,42 @@ LABEL29:
    iload                  0
    iconst                 1
    if_icmpgt              LABEL33
-   jump                   LABEL78
+   jump                   LABEL77
 LABEL33:
    lload                  1
    lconst                 0
    if_lcmpge              LABEL37
-   jump                   LABEL55
+   jump                   LABEL54
 LABEL37:
    lload                  1
    lconst                 9223372036854775807
    if_lcmplt              LABEL41
-   jump                   LABEL55
+   jump                   LABEL54
 LABEL41:
    sconst                 "<int_0="
    iload                  0
    tostring              
-   sconst                 "><int_0:spacer> x "
+   sconst                 "><long_0="
    lload                 
-   oload                  1
-   4126                  
-   sconst                 "<br>= "
+   4125                  
+   sconst                 "><long_1="
    lload                  1
-   oload                  1
-   4126                  
-   join_string            6
+   4125                  
+   sconst                 "><int_0:spacer> x <long_0:spacer><br>= <long_1:spacer>"
+   join_string            7
    ostore                 0
-   jump                   LABEL64
-LABEL55:
+   jump                   LABEL63
+LABEL54:
    sconst                 "<int_0="
    iload                  0
    tostring              
-   sconst                 "><int_0:spacer> x "
+   sconst                 "><long_0="
    lload                 
-   oload                  1
-   4126                  
-   join_string            4
+   4125                  
+   sconst                 "><int_0:spacer> x <long_0:spacer>"
+   join_string            5
    ostore                 0
-LABEL64:
+LABEL63:
    iconst                 526
    iconst                 -2147483645
    iconst                 -2147483643
@@ -91,11 +90,13 @@ LABEL64:
    iload                  1
    sconst                 "i"
    cc_setonmouseleave    
-   jump                   LABEL95
-LABEL78:
+   jump                   LABEL96
+LABEL77:
+   sconst                 "<long_0="
    lload                 
-   oload                  1
-   4126                  
+   4125                  
+   sconst                 "><long_0:spacer>"
+   join_string            3
    ostore                 0
    iconst                 526
    iconst                 -2147483645
@@ -110,14 +111,14 @@ LABEL78:
    iload                  1
    sconst                 "i"
    cc_setonmouseleave    
-LABEL95:
-   jump                   LABEL102
 LABEL96:
+   jump                   LABEL103
+LABEL97:
    iconst                 -1
    sconst                 ""
    cc_setonmouserepeat   
    iconst                 -1
    sconst                 ""
    cc_setonmouseleave    
-LABEL102:
+LABEL103:
    return                
