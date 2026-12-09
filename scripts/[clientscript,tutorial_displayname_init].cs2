@@ -1,10 +1,30 @@
 // 2573
-[clientscript,tutorial_displayname_init](component $com_tutorial_displayname_universe0, component $com_tutorial_displayname_look_up_name1, component $com_tutorial_displayname_set_name2, component $com_tutorial_displayname_name_text3, component $com_tutorial_displayname_main4, component $com_tutorial_displayname_name_highlight5, component $com_tutorial_displayname_name6)
-if (~on_mobile = 1) {
-	if_setposition(0, 10, ^setpos_abs_centre, ^setpos_abs_top, $com_tutorial_displayname_main4);
-}
+[clientscript,tutorial_displayname_init](component $com_tutorial_displayname_universe0, component $com_tutorial_displayname_look_up_name1, component $com_tutorial_displayname_set_name2, component $com_tutorial_displayname_name_text3, component $com_tutorial_displayname_main4, component $com_tutorial_displayname_name_highlight5, component $com_tutorial_displayname_name6, component $com_tutorial_displayname_frame7, component $com_tutorial_displayname_contents8, component $com_tutorial_displayname_header9, component $com_tutorial_displayname_info10, component $com_tutorial_displayname_status11, component $com_tutorial_displayname_box_left12, component $com_tutorial_displayname_box_middle13, component $com_tutorial_displayname_box_right14, component $com_tutorial_displayname_suggestions15, component $com_tutorial_displayname_suggestion116, component $com_tutorial_displayname_suggestion217, component $com_tutorial_displayname_suggestion318)
 ~chatdefault_stopinput;
 ~tutorial_displayname_buttons($com_tutorial_displayname_look_up_name1, $com_tutorial_displayname_set_name2, $com_tutorial_displayname_name_text3, $com_tutorial_displayname_name_highlight5, $com_tutorial_displayname_name6);
 %varcstring436 = %varcstring437;
 if_settext("<%varcstring436>*", $com_tutorial_displayname_name_text3);
 if_setonvartransmit("tutorial_displayname_buttons($com_tutorial_displayname_look_up_name1, $com_tutorial_displayname_set_name2, $com_tutorial_displayname_name_text3, $com_tutorial_displayname_name_highlight5, $com_tutorial_displayname_name6){traderemoved}", $com_tutorial_displayname_universe0);
+~script5055(
+	0 = $com_tutorial_displayname_universe0, 
+	1 = $com_tutorial_displayname_main4, 
+	2 = $com_tutorial_displayname_look_up_name1, 
+	3 = $com_tutorial_displayname_set_name2, 
+	4 = $com_tutorial_displayname_name_text3, 
+	5 = $com_tutorial_displayname_name_highlight5, 
+	6 = $com_tutorial_displayname_name6, 
+	7 = $com_tutorial_displayname_frame7, 
+	8 = $com_tutorial_displayname_contents8, 
+	9 = $com_tutorial_displayname_header9, 
+	10 = $com_tutorial_displayname_info10, 
+	11 = $com_tutorial_displayname_status11, 
+	12 = $com_tutorial_displayname_box_left12, 
+	13 = $com_tutorial_displayname_box_middle13, 
+	14 = $com_tutorial_displayname_box_right14, 
+	15 = $com_tutorial_displayname_suggestions15, 
+	16 = $com_tutorial_displayname_suggestion116, 
+	17 = $com_tutorial_displayname_suggestion217, 
+	18 = $com_tutorial_displayname_suggestion318, 
+	19 = -1, 
+	20 = -1
+);

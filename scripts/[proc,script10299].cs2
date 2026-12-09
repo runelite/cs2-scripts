@@ -3,10 +3,10 @@
 def_int $int0 = 0;
 def_int $int1 = 0;
 $int0, $int1 = client_version;
-if ($int0 < %client_version_allowed_major) {
-	return(0);
+if ($int0 > %client_version_allowed_major) {
+	return(1);
 }
-if ($int1 < %client_version_allowed_minor) {
-	return(0);
+if ($int0 = %client_version_allowed_major & $int1 >= %client_version_allowed_minor) {
+	return(1);
 }
-return(1);
+return(0);

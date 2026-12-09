@@ -1,0 +1,23 @@
+// 5075
+[proc,script5075]
+def_component $component0 = tutorial_overlay:dodger_top;
+def_graphic $graphic1 = clickcircle_filled;
+def_int $int2 = 64;
+def_int $int3 = -80;
+def_int $int4 = -80;
+def_int $int5 = 0;
+cc_create($component0, ^iftype_graphic, $int5, false);
+cc_setsize($int2, $int2, ^setsize_abs, ^setsize_abs);
+cc_setgraphic($graphic1);
+~script5077($component0, $int5, abs($int3), $int4);
+$int5 = calc($int5 + 1);
+cc_create($component0, ^iftype_graphic, $int5, false);
+cc_setsize($int2, $int2, ^setsize_abs, ^setsize_abs);
+cc_setgraphic($graphic1);
+~script5077($component0, $int5, $int3, abs($int4));
+$int5 = calc($int5 + 1);
+cc_create($component0, ^iftype_graphic, $int5, false);
+cc_setsize(1, 1, ^setsize_abs, ^setsize_abs);
+cc_setposition(0, 0, ^setpos_abs_left, ^setpos_abs_top);
+cc_setontimer("script5076(event_com, event_comsubid)");
+$int5 = calc($int5 + 1);

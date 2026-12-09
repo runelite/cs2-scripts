@@ -1,0 +1,6 @@
+// 1009
+[clientscript,script1009](int $int0, component $component1, int $comsubid2, string $string0)
+if (clientclock >= $int0 & cc_find($component1, $comsubid2) = true) {
+	cc_setontimer(null);
+	if_script_trigger(1161442384, worldmap:search, -1, 1, $string0);
+}
